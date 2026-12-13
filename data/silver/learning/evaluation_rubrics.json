@@ -1,0 +1,158 @@
+﻿[
+    {
+        "rubric_id": "RB001",
+        "module_id": "LM001",
+        "assessment_type": "coding_exercise",
+        "criteria": [
+            "Correct use of Java syntax",
+            "Object-oriented design",
+            "Code readability"
+        ],
+        "pass_threshold": 70.0,
+        "reviewer_role": "Technical Mentor",
+        "version": "1.0"
+    },
+    {
+        "rubric_id": "RB002",
+        "module_id": "LM002",
+        "assessment_type": "practical_demo",
+        "criteria": [
+            "Branch creation",
+            "Commit quality",
+            "Pull request workflow"
+        ],
+        "pass_threshold": 70.0,
+        "reviewer_role": "Team Lead",
+        "version": "1.0"
+    },
+    {
+        "rubric_id": "RB003",
+        "module_id": "LM003",
+        "assessment_type": "coding_exercise",
+        "criteria": [
+            "API implementation",
+            "Error handling",
+            "Unit test coverage"
+        ],
+        "pass_threshold": 75.0,
+        "reviewer_role": "Technical Mentor",
+        "version": "1.0"
+    },
+    {
+        "rubric_id": "RB004",
+        "module_id": "LM004",
+        "assessment_type": "practical_demo",
+        "criteria": [
+            "Data modelling",
+            "Dashboard accuracy",
+            "Visual clarity"
+        ],
+        "pass_threshold": 70.0,
+        "reviewer_role": "Analytics Lead",
+        "version": "1.0"
+    },
+    {
+        "rubric_id": "RB005",
+        "module_id": "LM005",
+        "assessment_type": "coding_exercise",
+        "criteria": [
+            "Query correctness",
+            "Join operations",
+            "Query efficiency"
+        ],
+        "pass_threshold": 75.0,
+        "reviewer_role": "Data Mentor",
+        "version": "1.0"
+    },
+    {
+        "rubric_id": "RB006",
+        "module_id": "LM006",
+        "assessment_type": "case_study",
+        "criteria": [
+            "Statistical reasoning",
+            "Interpretation",
+            "Communication of insights"
+        ],
+        "pass_threshold": 75.0,
+        "reviewer_role": "Analytics Lead",
+        "version": "1.0"
+    },
+    {
+        "rubric_id": "RB007",
+        "module_id": "LM007",
+        "assessment_type": "practical_demo",
+        "criteria": [
+            "Linux command usage",
+            "Network troubleshooting",
+            "System understanding"
+        ],
+        "pass_threshold": 70.0,
+        "reviewer_role": "Cloud Mentor",
+        "version": "1.0"
+    },
+    {
+        "rubric_id": "RB008",
+        "module_id": "LM008",
+        "assessment_type": "practical_demo",
+        "criteria": [
+            "Cloud resource configuration",
+            "Monitoring setup",
+            "Troubleshooting"
+        ],
+        "pass_threshold": 75.0,
+        "reviewer_role": "Cloud Lead",
+        "version": "1.0"
+    },
+    {
+        "rubric_id": "RB009",
+        "module_id": "LM009",
+        "assessment_type": "design_review",
+        "criteria": [
+            "Architecture decisions",
+            "Trade-off analysis",
+            "Mentoring approach"
+        ],
+        "pass_threshold": 80.0,
+        "reviewer_role": "Engineering Manager",
+        "version": "1.0"
+    },
+    {
+        "rubric_id": "RB010",
+        "module_id": "LM010",
+        "assessment_type": "practical_demo",
+        "criteria": [
+            "Kubernetes deployment",
+            "Service configuration",
+            "Helm usage"
+        ],
+        "pass_threshold": 75.0,
+        "reviewer_role": "Platform Engineer",
+        "version": "1.0"
+    },
+    {
+        "rubric_id": "RB011",
+        "module_id": "LM011",
+        "assessment_type": "practical_demo",
+        "criteria": [
+            "Experiment tracking",
+            "Model versioning",
+            "Deployment workflow"
+        ],
+        "pass_threshold": 75.0,
+        "reviewer_role": "MLOps Lead",
+        "version": "1.0"
+    },
+    {
+        "rubric_id": "RB012",
+        "module_id": "LM012",
+        "assessment_type": "practical_demo",
+        "criteria": [
+            "Infrastructure as Code",
+            "Pipeline configuration",
+            "Deployment validation"
+        ],
+        "pass_threshold": 75.0,
+        "reviewer_role": "DevOps Lead",
+        "version": "1.0"
+    }
+]

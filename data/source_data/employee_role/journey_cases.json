@@ -1,0 +1,111 @@
+﻿
+[
+  {
+    "case_id": "JC001",
+    "employee_id": "EMP001",
+    "journey_type": "onboarding",
+    "target_role": "Software Engineer",
+    "current_jd_id": "JD001",
+    "target_jd_id": "JD001",
+    "start_date": "2026-12-01",
+    "target_completion_date": "2027-01-15",
+    "business_priority": "high",
+    "case_description": "New graduate engineer onboarding into the backend engineering team."
+  },
+  {
+    "case_id": "JC002",
+    "employee_id": "EMP002",
+    "journey_type": "onboarding",
+    "target_role": "Data Analyst",
+    "current_jd_id": "JD002",
+    "target_jd_id": "JD002",
+    "start_date": "2026-12-01",
+    "target_completion_date": "2027-01-20",
+    "business_priority": "medium",
+    "case_description": "New junior analyst onboarding with a focus on SQL, analytics and reporting."
+  },
+  {
+    "case_id": "JC003",
+    "employee_id": "EMP003",
+    "journey_type": "onboarding",
+    "target_role": "Cloud Engineer",
+    "current_jd_id": "JD003",
+    "target_jd_id": "JD003",
+    "start_date": "2026-12-01",
+    "target_completion_date": "2027-01-20",
+    "business_priority": "high",
+    "case_description": "New cloud engineer onboarding into the cloud infrastructure team."
+  },
+  {
+    "case_id": "JC004",
+    "employee_id": "EMP004",
+    "journey_type": "promotion",
+    "target_role": "Senior Software Engineer",
+    "current_jd_id": "JD001",
+    "target_jd_id": "JD004",
+    "start_date": "2026-12-05",
+    "target_completion_date": "2027-03-31",
+    "business_priority": "high",
+    "case_description": "Promotion readiness assessment for a software engineer."
+  },
+  {
+    "case_id": "JC005",
+    "employee_id": "EMP005",
+    "journey_type": "promotion",
+    "target_role": "Senior Data Analyst",
+    "current_jd_id": "JD002",
+    "target_jd_id": "JD005",
+    "start_date": "2026-12-05",
+    "target_completion_date": "2027-03-31",
+    "business_priority": "medium",
+    "case_description": "Promotion readiness assessment for a data analyst."
+  },
+  {
+    "case_id": "JC006",
+    "employee_id": "EMP006",
+    "journey_type": "promotion",
+    "target_role": "Senior Cloud Engineer",
+    "current_jd_id": "JD003",
+    "target_jd_id": "JD006",
+    "start_date": "2026-12-05",
+    "target_completion_date": "2027-03-31",
+    "business_priority": "high",
+    "case_description": "Promotion readiness assessment for a cloud engineer."
+  },
+  {
+    "case_id": "JC007",
+    "employee_id": "EMP007",
+    "journey_type": "work_stack",
+    "target_role": "Backend Engineer - Kubernetes Platform",
+    "current_jd_id": "JD001",
+    "target_jd_id": "JD001",
+    "start_date": "2026-12-08",
+    "target_completion_date": "2027-02-15",
+    "business_priority": "high",
+    "case_description": "Temporary assignment to a Kubernetes-based microservices project."
+  },
+  {
+    "case_id": "JC008",
+    "employee_id": "EMP008",
+    "journey_type": "work_stack",
+    "target_role": "Data Scientist - MLOps Platform",
+    "current_jd_id": "JD002",
+    "target_jd_id": "JD002",
+    "start_date": "2026-12-08",
+    "target_completion_date": "2027-02-28",
+    "business_priority": "high",
+    "case_description": "Temporary assignment to an MLOps platform implementation."
+  },
+  {
+    "case_id": "JC009",
+    "employee_id": "EMP009",
+    "journey_type": "work_stack",
+    "target_role": "DevOps Engineer - Cloud Native Platform",
+    "current_jd_id": "JD003",
+    "target_jd_id": "JD003",
+    "start_date": "2026-12-08",
+    "target_completion_date": "2027-02-10",
+    "business_priority": "critical",
+    "case_description": "Temporary assignment to modernize the CI/CD and cloud deployment platform."
+  }
+]

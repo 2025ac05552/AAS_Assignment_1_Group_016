@@ -1,0 +1,134 @@
+﻿[
+    {
+        "jd_id": "JD001",
+        "role_title": "Software Engineer",
+        "department": "Engineering",
+        "role_level": "Junior",
+        "version": "1.0",
+        "required_skills": [
+            "Python",
+            "Java",
+            "SQL",
+            "Git",
+            "REST APIs"
+        ],
+        "responsibilities": [
+            "Develop application features",
+            "Write unit tests",
+            "Fix software defects"
+        ],
+        "experience_required_years": 0.0,
+        "effective_date": "2026-10-01"
+    },
+    {
+        "jd_id": "JD002",
+        "role_title": "Data Analyst",
+        "department": "Data Science",
+        "role_level": "Junior",
+        "version": "1.0",
+        "required_skills": [
+            "SQL",
+            "Excel",
+            "Python",
+            "Statistics",
+            "Power BI"
+        ],
+        "responsibilities": [
+            "Prepare reports",
+            "Analyze datasets",
+            "Build dashboards"
+        ],
+        "experience_required_years": 0.0,
+        "effective_date": "2026-10-01"
+    },
+    {
+        "jd_id": "JD003",
+        "role_title": "Cloud Engineer",
+        "department": "Cloud Engineering",
+        "role_level": "Junior",
+        "version": "1.0",
+        "required_skills": [
+            "Linux",
+            "Networking",
+            "Cloud Fundamentals",
+            "Python",
+            "Git"
+        ],
+        "responsibilities": [
+            "Configure cloud resources",
+            "Monitor infrastructure",
+            "Support deployments"
+        ],
+        "experience_required_years": 0.0,
+        "effective_date": "2026-10-01"
+    },
+    {
+        "jd_id": "JD004",
+        "role_title": "Senior Software Engineer",
+        "department": "Engineering",
+        "role_level": "Senior",
+        "version": "2.0",
+        "required_skills": [
+            "Python",
+            "Java",
+            "System Design",
+            "Code Review",
+            "Mentoring",
+            "CI/CD"
+        ],
+        "responsibilities": [
+            "Design application components",
+            "Review code",
+            "Mentor junior engineers",
+            "Own technical delivery"
+        ],
+        "experience_required_years": 4.0,
+        "effective_date": "2026-11-01"
+    },
+    {
+        "jd_id": "JD005",
+        "role_title": "Senior Data Analyst",
+        "department": "Data Science",
+        "role_level": "Senior",
+        "version": "2.0",
+        "required_skills": [
+            "SQL",
+            "Python",
+            "Advanced Statistics",
+            "Power BI",
+            "Stakeholder Management",
+            "Data Storytelling"
+        ],
+        "responsibilities": [
+            "Lead analytical projects",
+            "Validate business metrics",
+            "Present insights",
+            "Mentor analysts"
+        ],
+        "experience_required_years": 4.0,
+        "effective_date": "2026-11-01"
+    },
+    {
+        "jd_id": "JD006",
+        "role_title": "Senior Cloud Engineer",
+        "department": "Cloud Engineering",
+        "role_level": "Senior",
+        "version": "2.0",
+        "required_skills": [
+            "Linux",
+            "Networking",
+            "Kubernetes",
+            "Terraform",
+            "Cloud Architecture",
+            "Incident Management"
+        ],
+        "responsibilities": [
+            "Design cloud architecture",
+            "Lead infrastructure improvements",
+            "Handle complex incidents",
+            "Mentor engineers"
+        ],
+        "experience_required_years": 5.0,
+        "effective_date": "2026-11-01"
+    }
+]

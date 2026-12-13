@@ -1,0 +1,115 @@
+[
+  {
+    "plan_id": "PLAN-JC001",
+    "employee_id": "EMP001",
+    "case_id": "JC001",
+    "journey_type": "onboarding",
+    "estimated_completion_date": "2027-01-03",
+    "target_deadline": "2027-01-15",
+    "completion_status": "on_track",
+    "total_learning_hours": 23.0,
+    "uncovered_skills": []
+  },
+  {
+    "plan_id": "PLAN-JC002",
+    "employee_id": "EMP002",
+    "case_id": "JC002",
+    "journey_type": "onboarding",
+    "estimated_completion_date": "2027-01-03",
+    "target_deadline": "2027-01-20",
+    "completion_status": "on_track",
+    "total_learning_hours": 16.0,
+    "uncovered_skills": []
+  },
+  {
+    "plan_id": "PLAN-JC003",
+    "employee_id": "EMP003",
+    "case_id": "JC003",
+    "journey_type": "onboarding",
+    "estimated_completion_date": "2027-01-03",
+    "target_deadline": "2027-01-20",
+    "completion_status": "on_track",
+    "total_learning_hours": 23.0,
+    "uncovered_skills": []
+  },
+  {
+    "plan_id": "PLAN-JC004",
+    "employee_id": "EMP004",
+    "case_id": "JC004",
+    "journey_type": "promotion",
+    "estimated_completion_date": "2027-01-31",
+    "target_deadline": "2027-03-31",
+    "completion_status": "on_track",
+    "total_learning_hours": 35.0,
+    "uncovered_skills": []
+  },
+  {
+    "plan_id": "PLAN-JC005",
+    "employee_id": "EMP005",
+    "case_id": "JC005",
+    "journey_type": "promotion",
+    "estimated_completion_date": "2027-01-10",
+    "target_deadline": "2027-03-31",
+    "completion_status": "on_track",
+    "total_learning_hours": 20.0,
+    "uncovered_skills": [
+      "Python",
+      "Stakeholder Management"
+    ]
+  },
+  {
+    "plan_id": "PLAN-JC006",
+    "employee_id": "EMP006",
+    "case_id": "JC006",
+    "journey_type": "promotion",
+    "estimated_completion_date": "2027-01-24",
+    "target_deadline": "2027-03-31",
+    "completion_status": "on_track",
+    "total_learning_hours": 30.0,
+    "uncovered_skills": [
+      "Cloud Architecture"
+    ]
+  },
+  {
+    "plan_id": "PLAN-JC007",
+    "employee_id": "EMP007",
+    "case_id": "JC007",
+    "journey_type": "work_stack",
+    "estimated_completion_date": "2027-01-24",
+    "target_deadline": "2027-01-15",
+    "completion_status": "at_risk",
+    "total_learning_hours": 20.0,
+    "uncovered_skills": [
+      "docker",
+      "microservices"
+    ]
+  },
+  {
+    "plan_id": "PLAN-JC008",
+    "employee_id": "EMP008",
+    "case_id": "JC008",
+    "journey_type": "work_stack",
+    "estimated_completion_date": "2027-01-03",
+    "target_deadline": "2027-01-20",
+    "completion_status": "on_track",
+    "total_learning_hours": 12.0,
+    "uncovered_skills": [
+      "model monitoring",
+      "model versioning"
+    ]
+  },
+  {
+    "plan_id": "PLAN-JC009",
+    "employee_id": "EMP009",
+    "case_id": "JC009",
+    "journey_type": "work_stack",
+    "estimated_completion_date": "2027-02-28",
+    "target_deadline": "2027-01-10",
+    "completion_status": "at_risk",
+    "total_learning_hours": 30.0,
+    "uncovered_skills": [
+      "advanced ci/cd",
+      "infrastructure automation"
+    ]
+  }
+]

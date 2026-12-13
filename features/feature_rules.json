@@ -1,0 +1,21 @@
+{
+  "rule_version": "1.0",
+  "poc_delivery_urgency": {
+    "priority_weights": {
+      "low": 1,
+      "medium": 2,
+      "high": 3,
+      "critical": 4
+    },
+    "deadline_weights": {
+      "overdue": 5,
+      "within_7_days": 4,
+      "within_14_days": 3,
+      "within_30_days": 2,
+      "more_than_30_days": 1
+    },
+    "deadline_selection": "minimum non-null days remaining across required_by, project milestone and PoC deadline",
+    "score_formula": "priority_weight * deadline_weight",
+    "interpretation": "Higher score means higher learning urgency; rule is advisory and does not make staffing or promotion decisions."
+  }
+}

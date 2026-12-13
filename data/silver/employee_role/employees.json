@@ -1,0 +1,92 @@
+﻿[
+    {
+        "employee_id": "EMP001",
+        "employee_name": "Aarav Sharma",
+        "department": "Engineering",
+        "current_role": "Graduate Software Engineer",
+        "experience_years": 0.0,
+        "joining_date": "2026-12-01",
+        "manager_id": "MGR001",
+        "employment_type": "Full-time"
+    },
+    {
+        "employee_id": "EMP002",
+        "employee_name": "Meera Iyer",
+        "department": "Data Science",
+        "current_role": "Junior Data Analyst",
+        "experience_years": 0.0,
+        "joining_date": "2026-12-01",
+        "manager_id": "MGR002",
+        "employment_type": "Full-time"
+    },
+    {
+        "employee_id": "EMP003",
+        "employee_name": "Kabir Mehta",
+        "department": "Cloud Engineering",
+        "current_role": "Associate Cloud Engineer",
+        "experience_years": 0.0,
+        "joining_date": "2026-12-01",
+        "manager_id": "MGR003",
+        "employment_type": "Full-time"
+    },
+    {
+        "employee_id": "EMP004",
+        "employee_name": "Riya Kapoor",
+        "department": "Engineering",
+        "current_role": "Software Engineer",
+        "experience_years": 3.5,
+        "joining_date": "2023-04-10",
+        "manager_id": "MGR001",
+        "employment_type": "Full-time"
+    },
+    {
+        "employee_id": "EMP005",
+        "employee_name": "Arjun Nair",
+        "department": "Data Science",
+        "current_role": "Data Analyst",
+        "experience_years": 4.2,
+        "joining_date": "2022-08-15",
+        "manager_id": "MGR002",
+        "employment_type": "Full-time"
+    },
+    {
+        "employee_id": "EMP006",
+        "employee_name": "Sana Khan",
+        "department": "Cloud Engineering",
+        "current_role": "Cloud Engineer",
+        "experience_years": 5.0,
+        "joining_date": "2021-11-20",
+        "manager_id": "MGR003",
+        "employment_type": "Full-time"
+    },
+    {
+        "employee_id": "EMP007",
+        "employee_name": "Dev Patel",
+        "department": "Engineering",
+        "current_role": "Backend Engineer",
+        "experience_years": 3.0,
+        "joining_date": "2023-06-12",
+        "manager_id": "MGR001",
+        "employment_type": "Full-time"
+    },
+    {
+        "employee_id": "EMP008",
+        "employee_name": "Ananya Rao",
+        "department": "Data Science",
+        "current_role": "Data Scientist",
+        "experience_years": 4.5,
+        "joining_date": "2022-03-07",
+        "manager_id": "MGR002",
+        "employment_type": "Full-time"
+    },
+    {
+        "employee_id": "EMP009",
+        "employee_name": "Ishaan Verma",
+        "department": "Cloud Engineering",
+        "current_role": "DevOps Engineer",
+        "experience_years": 5.2,
+        "joining_date": "2021-09-13",
+        "manager_id": "MGR003",
+        "employment_type": "Full-time"
+    }
+]

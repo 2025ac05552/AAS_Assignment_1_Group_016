@@ -1,0 +1,47 @@
+﻿[
+    {
+        "expectation_id": "UE001",
+        "employee_id": "EMP001",
+        "case_id": "JC001",
+        "document_date": "2026-12-02",
+        "source_type": "Week-1 manager notes",
+        "formal_jd_reference": "JD001",
+        "expectations": [
+            "Become familiar with the team's branching strategy.",
+            "Understand the existing backend service architecture.",
+            "Participate in code reviews before independently merging changes.",
+            "Learn the team's incident escalation process."
+        ],
+        "review_status": "pending_manager_confirmation"
+    },
+    {
+        "expectation_id": "UE002",
+        "employee_id": "EMP002",
+        "case_id": "JC002",
+        "document_date": "2026-12-02",
+        "source_type": "Week-1 manager notes",
+        "formal_jd_reference": "JD002",
+        "expectations": [
+            "Understand the organization's standard business metrics.",
+            "Learn the reporting calendar and dashboard conventions.",
+            "Validate source data before publishing reports.",
+            "Coordinate with business stakeholders for clarification."
+        ],
+        "review_status": "pending_manager_confirmation"
+    },
+    {
+        "expectation_id": "UE003",
+        "employee_id": "EMP003",
+        "case_id": "JC003",
+        "document_date": "2026-12-02",
+        "source_type": "Week-1 manager notes",
+        "formal_jd_reference": "JD003",
+        "expectations": [
+            "Learn the cloud account and resource naming standards.",
+            "Understand infrastructure change approval procedures.",
+            "Review monitoring alerts with a senior engineer.",
+            "Follow the team's cloud security checklist."
+        ],
+        "review_status": "pending_manager_confirmation"
+    }
+]

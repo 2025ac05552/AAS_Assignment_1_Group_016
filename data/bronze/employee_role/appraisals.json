@@ -1,0 +1,39 @@
+﻿
+[
+  {
+    "appraisal_id": "APR001",
+    "employee_id": "EMP004",
+    "review_period": "2026-H1",
+    "technical_rating": 4.2,
+    "delivery_rating": 4.0,
+    "collaboration_rating": 4.1,
+    "leadership_rating": 3.0,
+    "strengths": ["Backend development", "Reliable delivery", "Code quality"],
+    "improvement_areas": ["System design", "Mentoring"],
+    "manager_summary": "Strong individual contributor who should develop technical leadership skills."
+  },
+  {
+    "appraisal_id": "APR002",
+    "employee_id": "EMP005",
+    "review_period": "2026-H1",
+    "technical_rating": 4.1,
+    "delivery_rating": 4.2,
+    "collaboration_rating": 4.0,
+    "leadership_rating": 3.2,
+    "strengths": ["SQL analysis", "Dashboard development", "Business understanding"],
+    "improvement_areas": ["Advanced statistical methods", "Stakeholder communication"],
+    "manager_summary": "Consistent analyst with potential to lead analytical workstreams."
+  },
+  {
+    "appraisal_id": "APR003",
+    "employee_id": "EMP006",
+    "review_period": "2026-H1",
+    "technical_rating": 4.3,
+    "delivery_rating": 4.1,
+    "collaboration_rating": 3.9,
+    "leadership_rating": 3.1,
+    "strengths": ["Cloud operations", "Incident resolution", "Infrastructure automation"],
+    "improvement_areas": ["Cloud architecture", "Technical mentoring"],
+    "manager_summary": "Strong cloud engineer who needs broader architecture ownership."
+  }
+]

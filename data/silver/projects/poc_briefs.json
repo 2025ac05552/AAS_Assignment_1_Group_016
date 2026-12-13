@@ -1,0 +1,74 @@
+﻿[
+    {
+        "poc_id": "POC001",
+        "case_id": "JC007",
+        "employee_id": "EMP007",
+        "title": "Kubernetes Microservices Deployment PoC",
+        "business_objective": "Demonstrate reliable deployment of backend microservices on Kubernetes.",
+        "target_technology": [
+            "Kubernetes",
+            "Helm"
+        ],
+        "expected_deliverables": [
+            "Working deployment",
+            "Service configuration",
+            "Deployment documentation"
+        ],
+        "deadline": "2027-02-15",
+        "success_criteria": [
+            "Successful deployment",
+            "Service availability",
+            "Documented deployment process"
+        ],
+        "technical_owner": "MGR001"
+    },
+    {
+        "poc_id": "POC002",
+        "case_id": "JC008",
+        "employee_id": "EMP008",
+        "title": "MLflow Model Lifecycle PoC",
+        "business_objective": "Demonstrate experiment tracking and reproducible model deployment.",
+        "target_technology": [
+            "MLflow",
+            "Model Registry",
+            "Model Deployment"
+        ],
+        "expected_deliverables": [
+            "Tracked experiment",
+            "Registered model",
+            "Deployment demonstration"
+        ],
+        "deadline": "2027-02-28",
+        "success_criteria": [
+            "Reproducible experiment",
+            "Versioned model",
+            "Successful deployment"
+        ],
+        "technical_owner": "MGR002"
+    },
+    {
+        "poc_id": "POC003",
+        "case_id": "JC009",
+        "employee_id": "EMP009",
+        "title": "Cloud Native CI/CD Modernization PoC",
+        "business_objective": "Demonstrate automated infrastructure provisioning and cloud-native deployment.",
+        "target_technology": [
+            "Terraform",
+            "Kubernetes",
+            "CI/CD",
+            "Cloud Monitoring"
+        ],
+        "expected_deliverables": [
+            "Infrastructure configuration",
+            "Automated pipeline",
+            "Monitoring demonstration"
+        ],
+        "deadline": "2027-02-10",
+        "success_criteria": [
+            "Repeatable infrastructure deployment",
+            "Automated release",
+            "Operational visibility"
+        ],
+        "technical_owner": "MGR003"
+    }
+]

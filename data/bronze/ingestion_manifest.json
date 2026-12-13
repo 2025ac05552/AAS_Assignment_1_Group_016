@@ -1,0 +1,222 @@
+﻿[
+    {
+        "source_layer": "source_data",
+        "target_layer": "bronze",
+        "category": "employee_role",
+        "file_name": "appraisals.json",
+        "source_path": "data\\source_data\\employee_role\\appraisals.json",
+        "bronze_path": "data\\bronze\\employee_role\\appraisals.json",
+        "record_count": 3,
+        "ingestion_timestamp": "2026-12-09T16:05:53.196680+00:00",
+        "status": "SUCCESS"
+    },
+    {
+        "source_layer": "source_data",
+        "target_layer": "bronze",
+        "category": "employee_role",
+        "file_name": "competency_matrices.json",
+        "source_path": "data\\source_data\\employee_role\\competency_matrices.json",
+        "bronze_path": "data\\bronze\\employee_role\\competency_matrices.json",
+        "record_count": 9,
+        "ingestion_timestamp": "2026-12-09T16:05:53.198937+00:00",
+        "status": "SUCCESS"
+    },
+    {
+        "source_layer": "source_data",
+        "target_layer": "bronze",
+        "category": "employee_role",
+        "file_name": "employees.json",
+        "source_path": "data\\source_data\\employee_role\\employees.json",
+        "bronze_path": "data\\bronze\\employee_role\\employees.json",
+        "record_count": 9,
+        "ingestion_timestamp": "2026-12-09T16:05:53.201025+00:00",
+        "status": "SUCCESS"
+    },
+    {
+        "source_layer": "source_data",
+        "target_layer": "bronze",
+        "category": "employee_role",
+        "file_name": "feedback_360.json",
+        "source_path": "data\\source_data\\employee_role\\feedback_360.json",
+        "bronze_path": "data\\bronze\\employee_role\\feedback_360.json",
+        "record_count": 3,
+        "ingestion_timestamp": "2026-12-09T16:05:53.203411+00:00",
+        "status": "SUCCESS"
+    },
+    {
+        "source_layer": "source_data",
+        "target_layer": "bronze",
+        "category": "employee_role",
+        "file_name": "interview_feedback.json",
+        "source_path": "data\\source_data\\employee_role\\interview_feedback.json",
+        "bronze_path": "data\\bronze\\employee_role\\interview_feedback.json",
+        "record_count": 0,
+        "ingestion_timestamp": "2026-12-09T16:05:53.207119+00:00",
+        "status": "SUCCESS"
+    },
+    {
+        "source_layer": "source_data",
+        "target_layer": "bronze",
+        "category": "employee_role",
+        "file_name": "job_descriptions.json",
+        "source_path": "data\\source_data\\employee_role\\job_descriptions.json",
+        "bronze_path": "data\\bronze\\employee_role\\job_descriptions.json",
+        "record_count": 6,
+        "ingestion_timestamp": "2026-12-09T16:05:53.209676+00:00",
+        "status": "SUCCESS"
+    },
+    {
+        "source_layer": "source_data",
+        "target_layer": "bronze",
+        "category": "employee_role",
+        "file_name": "journey_cases.json",
+        "source_path": "data\\source_data\\employee_role\\journey_cases.json",
+        "bronze_path": "data\\bronze\\employee_role\\journey_cases.json",
+        "record_count": 9,
+        "ingestion_timestamp": "2026-12-09T16:05:53.212844+00:00",
+        "status": "SUCCESS"
+    },
+    {
+        "source_layer": "source_data",
+        "target_layer": "bronze",
+        "category": "employee_role",
+        "file_name": "resumes.json",
+        "source_path": "data\\source_data\\employee_role\\resumes.json",
+        "bronze_path": "data\\bronze\\employee_role\\resumes.json",
+        "record_count": 3,
+        "ingestion_timestamp": "2026-12-09T16:05:53.215007+00:00",
+        "status": "SUCCESS"
+    },
+    {
+        "source_layer": "source_data",
+        "target_layer": "bronze",
+        "category": "employee_role",
+        "file_name": "unsaid_expectations.json",
+        "source_path": "data\\source_data\\employee_role\\unsaid_expectations.json",
+        "bronze_path": "data\\bronze\\employee_role\\unsaid_expectations.json",
+        "record_count": 3,
+        "ingestion_timestamp": "2026-12-09T16:05:53.220318+00:00",
+        "status": "SUCCESS"
+    },
+    {
+        "source_layer": "source_data",
+        "target_layer": "bronze",
+        "category": "workforce",
+        "file_name": "employee_schedules.json",
+        "source_path": "data\\source_data\\workforce\\employee_schedules.json",
+        "bronze_path": "data\\bronze\\workforce\\employee_schedules.json",
+        "record_count": 9,
+        "ingestion_timestamp": "2026-12-09T16:05:53.656215+00:00",
+        "status": "SUCCESS"
+    },
+    {
+        "source_layer": "source_data",
+        "target_layer": "bronze",
+        "category": "workforce",
+        "file_name": "leave_records.json",
+        "source_path": "data\\source_data\\workforce\\leave_records.json",
+        "bronze_path": "data\\bronze\\workforce\\leave_records.json",
+        "record_count": 3,
+        "ingestion_timestamp": "2026-12-09T16:05:53.659686+00:00",
+        "status": "SUCCESS"
+    },
+    {
+        "source_layer": "source_data",
+        "target_layer": "bronze",
+        "category": "workforce",
+        "file_name": "workload_events.json",
+        "source_path": "data\\source_data\\workforce\\workload_events.json",
+        "bronze_path": "data\\bronze\\workforce\\workload_events.json",
+        "record_count": 3,
+        "ingestion_timestamp": "2026-12-09T16:05:53.661982+00:00",
+        "status": "SUCCESS"
+    },
+    {
+        "source_layer": "source_data",
+        "target_layer": "bronze",
+        "category": "projects",
+        "file_name": "poc_briefs.json",
+        "source_path": "data\\source_data\\projects\\poc_briefs.json",
+        "bronze_path": "data\\bronze\\projects\\poc_briefs.json",
+        "record_count": 3,
+        "ingestion_timestamp": "2026-12-09T16:09:32.887327+00:00",
+        "status": "SUCCESS"
+    },
+    {
+        "source_layer": "source_data",
+        "target_layer": "bronze",
+        "category": "projects",
+        "file_name": "project_delivery.json",
+        "source_path": "data\\source_data\\projects\\project_delivery.json",
+        "bronze_path": "data\\bronze\\projects\\project_delivery.json",
+        "record_count": 3,
+        "ingestion_timestamp": "2026-12-09T16:09:32.889639+00:00",
+        "status": "SUCCESS"
+    },
+    {
+        "source_layer": "source_data",
+        "target_layer": "bronze",
+        "category": "projects",
+        "file_name": "work_stack_requirements.json",
+        "source_path": "data\\source_data\\projects\\work_stack_requirements.json",
+        "bronze_path": "data\\bronze\\projects\\work_stack_requirements.json",
+        "record_count": 3,
+        "ingestion_timestamp": "2026-12-09T16:09:32.891854+00:00",
+        "status": "SUCCESS"
+    },
+    {
+        "source_layer": "source_data",
+        "target_layer": "bronze",
+        "category": "adhoc",
+        "file_name": "knowledge_transfer.json",
+        "source_path": "data\\source_data\\adhoc\\knowledge_transfer.json",
+        "bronze_path": "data\\bronze\\adhoc\\knowledge_transfer.json",
+        "record_count": 3,
+        "ingestion_timestamp": "2026-12-09T16:09:32.920973+00:00",
+        "status": "SUCCESS"
+    },
+    {
+        "source_layer": "source_data",
+        "target_layer": "bronze",
+        "category": "adhoc",
+        "file_name": "meeting_notes.json",
+        "source_path": "data\\source_data\\adhoc\\meeting_notes.json",
+        "bronze_path": "data\\bronze\\adhoc\\meeting_notes.json",
+        "record_count": 3,
+        "ingestion_timestamp": "2026-12-09T16:09:32.923245+00:00",
+        "status": "SUCCESS"
+    },
+    {
+        "source_layer": "source_data",
+        "target_layer": "bronze",
+        "category": "adhoc",
+        "file_name": "transcripts.json",
+        "source_path": "data\\source_data\\adhoc\\transcripts.json",
+        "bronze_path": "data\\bronze\\adhoc\\transcripts.json",
+        "record_count": 3,
+        "ingestion_timestamp": "2026-12-09T16:09:32.926053+00:00",
+        "status": "SUCCESS"
+    },
+    {
+        "source_layer": "source_data",
+        "target_layer": "bronze",
+        "category": "learning",
+        "file_name": "evaluation_rubrics.json",
+        "source_path": "data/source_data/learning/evaluation_rubrics.json",
+        "bronze_path": "data/bronze/learning/evaluation_rubrics.json",
+        "record_count": 12,
+        "ingestion_timestamp": "2026-12-10T15:55:56.039107+00:00",
+        "status": "SUCCESS"
+    },
+    {
+        "source_layer": "source_data",
+        "target_layer": "bronze",
+        "category": "learning",
+        "file_name": "learning_catalogue.json",
+        "source_path": "data/source_data/learning/learning_catalogue.json",
+        "bronze_path": "data/bronze/learning/learning_catalogue.json",
+        "record_count": 12,
+        "ingestion_timestamp": "2026-12-10T15:55:56.039396+00:00",
+        "status": "SUCCESS"
+    }
+]

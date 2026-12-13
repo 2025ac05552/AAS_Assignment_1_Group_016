@@ -1,0 +1,63 @@
+{
+  "generated_at": "2026-12-13T15:32:15.175971+00:00",
+  "row_count": 9,
+  "drift_status": "within_threshold",
+  "alerts": [],
+  "comparisons": [
+    {
+      "feature": "resume_role_fit_pct",
+      "baseline_mean": 73.3333,
+      "current_mean": 73.3333,
+      "relative_mean_change": 0.0,
+      "baseline_null_rate": 0.6667,
+      "current_null_rate": 0.6667,
+      "status": "within_threshold"
+    },
+    {
+      "feature": "appraisal_average_rating",
+      "baseline_mean": 3.8533,
+      "current_mean": 3.8533,
+      "relative_mean_change": 0.0,
+      "baseline_null_rate": 0.6667,
+      "current_null_rate": 0.6667,
+      "status": "within_threshold"
+    },
+    {
+      "feature": "feedback_360_average_rating",
+      "baseline_mean": 4.0333,
+      "current_mean": 4.0333,
+      "relative_mean_change": 0.0,
+      "baseline_null_rate": 0.6667,
+      "current_null_rate": 0.6667,
+      "status": "within_threshold"
+    },
+    {
+      "feature": "weekly_available_hours",
+      "baseline_mean": 5.6667,
+      "current_mean": 5.6667,
+      "relative_mean_change": 0.0,
+      "baseline_null_rate": 0.0,
+      "current_null_rate": 0.0,
+      "status": "within_threshold"
+    },
+    {
+      "feature": "scheduled_working_hours",
+      "baseline_mean": 40.0,
+      "current_mean": 40.0,
+      "relative_mean_change": 0.0,
+      "baseline_null_rate": 0.0,
+      "current_null_rate": 0.0,
+      "status": "within_threshold"
+    },
+    {
+      "feature": "poc_delivery_urgency_score",
+      "baseline_mean": 4.6667,
+      "current_mean": 4.6667,
+      "relative_mean_change": 0.0,
+      "baseline_null_rate": 0.6667,
+      "current_null_rate": 0.6667,
+      "status": "within_threshold"
+    }
+  ],
+  "limitations": "Small synthetic sample; thresholds are operational indicators, not statistical drift proof."
+}

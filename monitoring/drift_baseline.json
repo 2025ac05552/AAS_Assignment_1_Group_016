@@ -1,0 +1,53 @@
+{
+  "row_count": 9,
+  "features": {
+    "resume_role_fit_pct": {
+      "non_null_count": 3,
+      "null_rate": 0.6667,
+      "mean": 73.3333,
+      "std": 18.8562,
+      "minimum": 60.0,
+      "maximum": 100.0
+    },
+    "appraisal_average_rating": {
+      "non_null_count": 3,
+      "null_rate": 0.6667,
+      "mean": 3.8533,
+      "std": 0.0205,
+      "minimum": 3.83,
+      "maximum": 3.88
+    },
+    "feedback_360_average_rating": {
+      "non_null_count": 3,
+      "null_rate": 0.6667,
+      "mean": 4.0333,
+      "std": 0.1247,
+      "minimum": 3.9,
+      "maximum": 4.2
+    },
+    "weekly_available_hours": {
+      "non_null_count": 9,
+      "null_rate": 0.0,
+      "mean": 5.6667,
+      "std": 1.633,
+      "minimum": 3.0,
+      "maximum": 8.0
+    },
+    "scheduled_working_hours": {
+      "non_null_count": 9,
+      "null_rate": 0.0,
+      "mean": 40.0,
+      "std": 0.0,
+      "minimum": 40.0,
+      "maximum": 40.0
+    },
+    "poc_delivery_urgency_score": {
+      "non_null_count": 3,
+      "null_rate": 0.6667,
+      "mean": 4.6667,
+      "std": 2.357,
+      "minimum": 3.0,
+      "maximum": 8.0
+    }
+  }
+}

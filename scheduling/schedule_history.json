@@ -1,0 +1,80 @@
+[
+  {
+    "schedule_version": "SCHED-20261212T112731Z",
+    "created_at": "2026-12-12T11:27:31.922388+00:00",
+    "changed_inputs": [
+      "data\\operational_store\\learning_plans.json",
+      "data\\silver\\workforce\\employee_schedules.json",
+      "data\\silver\\workforce\\leave_records.json",
+      "data\\silver\\workforce\\workload_events.json"
+    ],
+    "changed_week_count": 10,
+    "schedule_rows": 46
+  },
+  {
+    "schedule_version": "SCHED-20261212T114410090060Z",
+    "created_at": "2026-12-12T11:44:10.362783+00:00",
+    "changed_inputs": [
+      "data\\operational_store\\learning_plans.json"
+    ],
+    "changed_week_count": 10,
+    "schedule_rows": 46,
+    "snapshot_directory": "data\\operational_store\\schedule_versions\\SCHED-20261212T114410090060Z",
+    "snapshot_sha256": {
+      "training_schedule.json": "988e8fa6269cd13055868c9e0dcc20c339b7dc3716bd54b0014c1663f5fceea2",
+      "training_schedule_baseline.json": "edfefb545549b8b5b5d0af8343b01411e5e3aaa1658168584843f1e117cb2e14",
+      "training_schedule_summary.json": "bd29ac18009fb6121a81b9563d67b5a30dc5a67d5f319f958e79ff7a2d73474d",
+      "schedule_timeline_diff.json": "fb18679d02c89b5e47ba5ec6ba1f2a3f9bb915d5e08eaa1415fe3014b9be97f6",
+      "input_fingerprints.json": "953ce18bd777cfd9554f224ad907c5f3ea7438922920c572a9f24fe6b869d0f9"
+    }
+  },
+  {
+    "schedule_version": "SCHED-20261212T115216494887Z",
+    "created_at": "2026-12-12T11:52:16.730560+00:00",
+    "changed_inputs": [
+      "data\\operational_store\\learning_plans.json"
+    ],
+    "changed_week_count": 10,
+    "schedule_rows": 46,
+    "snapshot_directory": "data\\operational_store\\schedule_versions\\SCHED-20261212T115216494887Z",
+    "snapshot_sha256": {
+      "training_schedule.json": "988e8fa6269cd13055868c9e0dcc20c339b7dc3716bd54b0014c1663f5fceea2",
+      "training_schedule_baseline.json": "edfefb545549b8b5b5d0af8343b01411e5e3aaa1658168584843f1e117cb2e14",
+      "training_schedule_summary.json": "bd29ac18009fb6121a81b9563d67b5a30dc5a67d5f319f958e79ff7a2d73474d",
+      "schedule_timeline_diff.json": "c560559b2cb1826eae1b104134c31f74906763f094725945c77988144efd6a83",
+      "input_fingerprints.json": "01649121d665ba363157f7f9ed9287f35d6563e05414d626c0a579ead800051d"
+    }
+  },
+  {
+    "schedule_version": "SCHED-20261213T120445056537Z",
+    "created_at": "2026-12-13T12:04:45.377058+00:00",
+    "changed_inputs": [
+      "data\\operational_store\\learning_plans.json"
+    ],
+    "changed_week_count": 10,
+    "schedule_rows": 46,
+    "snapshot_directory": "data\\operational_store\\schedule_versions\\SCHED-20261213T120445056537Z",
+    "snapshot_sha256": {
+      "training_schedule.json": "988e8fa6269cd13055868c9e0dcc20c339b7dc3716bd54b0014c1663f5fceea2",
+      "training_schedule_baseline.json": "edfefb545549b8b5b5d0af8343b01411e5e3aaa1658168584843f1e117cb2e14",
+      "training_schedule_summary.json": "bd29ac18009fb6121a81b9563d67b5a30dc5a67d5f319f958e79ff7a2d73474d",
+      "schedule_timeline_diff.json": "d58b7c3460aed48bcaadfb5fdec971e31654a27b4eafdfeedc028655e4b89fc6",
+      "input_fingerprints.json": "981088f9fc19e7fefb1a7ac3f66f42c9b5f5823ac8aa88a89105939d558b4b87"
+    }
+  },
+  {
+    "schedule_version": "SCHED-20261213T120803176771Z",
+    "created_at": "2026-12-13T12:08:03.423899+00:00",
+    "changed_inputs": [],
+    "changed_week_count": 10,
+    "schedule_rows": 46,
+    "snapshot_directory": "data\\operational_store\\schedule_versions\\SCHED-20261213T120803176771Z",
+    "snapshot_sha256": {
+      "training_schedule.json": "988e8fa6269cd13055868c9e0dcc20c339b7dc3716bd54b0014c1663f5fceea2",
+      "training_schedule_baseline.json": "edfefb545549b8b5b5d0af8343b01411e5e3aaa1658168584843f1e117cb2e14",
+      "training_schedule_summary.json": "bd29ac18009fb6121a81b9563d67b5a30dc5a67d5f319f958e79ff7a2d73474d",
+      "schedule_timeline_diff.json": "ed5db39ca031a70922b63e1cd85d3f35399cd1c54680fdfbe0b014b97ba617d3",
+      "input_fingerprints.json": "981088f9fc19e7fefb1a7ac3f66f42c9b5f5823ac8aa88a89105939d558b4b87"
+    }
+  }
+]

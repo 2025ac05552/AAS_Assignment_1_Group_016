@@ -1,0 +1,36 @@
+﻿
+[
+  {
+    "delivery_id": "PD001",
+    "employee_id": "EMP007",
+    "case_id": "JC007",
+    "project_name": "Cloud Native Order Management",
+    "project_role": "Backend Engineer",
+    "project_start_date": "2026-12-08",
+    "target_milestone_date": "2027-02-15",
+    "delivery_status": "in_progress",
+    "responsibilities": ["Develop microservices", "Integrate Kubernetes services", "Support deployment testing"]
+  },
+  {
+    "delivery_id": "PD002",
+    "employee_id": "EMP008",
+    "case_id": "JC008",
+    "project_name": "Enterprise MLOps Enablement",
+    "project_role": "Data Scientist",
+    "project_start_date": "2026-12-08",
+    "target_milestone_date": "2027-02-28",
+    "delivery_status": "in_progress",
+    "responsibilities": ["Prepare model deployment workflow", "Track experiments", "Support model monitoring"]
+  },
+  {
+    "delivery_id": "PD003",
+    "employee_id": "EMP009",
+    "case_id": "JC009",
+    "project_name": "Cloud Deployment Modernization",
+    "project_role": "DevOps Engineer",
+    "project_start_date": "2026-12-08",
+    "target_milestone_date": "2027-02-10",
+    "delivery_status": "in_progress",
+    "responsibilities": ["Automate infrastructure", "Improve CI/CD pipelines", "Support cloud-native release"]
+  }
+]

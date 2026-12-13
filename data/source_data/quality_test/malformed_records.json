@@ -1,0 +1,62 @@
+﻿
+[
+  {
+    "record_id": "BAD001",
+    "record_type": "employee",
+    "employee_id": "EMP010",
+    "employee_name": "Test Employee",
+    "department": "Engineering",
+    "current_role": "Software Engineer",
+    "joining_date": "2026-12-01",
+    "employment_type": "Full-time",
+    "manager_id": "MGR001",
+    "issue": "Missing mandatory experience_years field"
+  },
+  {
+    "record_id": "BAD002",
+    "record_type": "job_description",
+    "jd_id": "JD_BAD001",
+    "role_title": "Senior Data Engineer",
+    "department": "Data Science",
+    "role_level": "Senior",
+    "required_skills": ["Python", "SQL", "Spark"],
+    "responsibilities": ["Build data pipelines"],
+    "issue": "Missing job description version and effective date"
+  },
+  {
+    "record_id": "BAD003",
+    "record_type": "employee",
+    "employee_id": "EMP011",
+    "employee_name": "Confidential Test User",
+    "department": "Engineering",
+    "current_role": "Backend Engineer",
+    "joining_date": "2026-12-01",
+    "experience_years": 2,
+    "employment_type": "Full-time",
+    "manager_id": "MGR001",
+    "personal_information": {
+      "email": "confidential.test@example.invalid",
+      "phone": "9999999999",
+      "national_id": "SYNTHETIC-ID-12345"
+    },
+    "issue": "Sensitive personal information present in an unapproved source field"
+  },
+  {
+    "record_id": "BAD004",
+    "record_type": "competency_matrix",
+    "matrix_id": "CM_BAD001",
+    "employee_id": "EMP004",
+    "case_id": "JC004",
+    "competencies": {
+      "System Design": {
+        "current_level": 5,
+        "required_level": 3
+      },
+      "Mentoring": {
+        "current_level": -1,
+        "required_level": 3
+      }
+    },
+    "issue": "Invalid competency level values and contradictory assessment data"
+  }
+]

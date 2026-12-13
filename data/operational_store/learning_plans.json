@@ -1,0 +1,505 @@
+[
+  {
+    "plan_id": "PLAN-JC001",
+    "plan_version": "1.0",
+    "employee_id": "EMP001",
+    "case_id": "JC001",
+    "journey_type": "onboarding",
+    "target_role": "Software Engineer",
+    "target_completion_date": "2027-01-15",
+    "as_of_date": "2026-12-12",
+    "identified_skill_gaps": [
+      "Git",
+      "Java",
+      "REST APIs"
+    ],
+    "uncovered_skills": [],
+    "total_learning_hours": 23.0,
+    "status": "draft_pending_human_review",
+    "modules": [
+      {
+        "sequence": 1,
+        "module_id": "LM001",
+        "module_name": "Java and Object-Oriented Programming",
+        "skills": [
+          "Java",
+          "OOP"
+        ],
+        "duration_hours": 8.0,
+        "prerequisites": [],
+        "delivery_mode": "self_paced"
+      },
+      {
+        "sequence": 2,
+        "module_id": "LM002",
+        "module_name": "Git and Collaborative Development",
+        "skills": [
+          "Git",
+          "Code Review"
+        ],
+        "duration_hours": 5.0,
+        "prerequisites": [],
+        "delivery_mode": "self_paced"
+      },
+      {
+        "sequence": 3,
+        "module_id": "LM003",
+        "module_name": "REST API Development and Testing",
+        "skills": [
+          "REST APIs",
+          "Unit Testing"
+        ],
+        "duration_hours": 10.0,
+        "prerequisites": [
+          "LM001"
+        ],
+        "delivery_mode": "instructor_led"
+      }
+    ]
+  },
+  {
+    "plan_id": "PLAN-JC002",
+    "plan_version": "1.0",
+    "employee_id": "EMP002",
+    "case_id": "JC002",
+    "journey_type": "onboarding",
+    "target_role": "Data Analyst",
+    "target_completion_date": "2027-01-20",
+    "as_of_date": "2026-12-12",
+    "identified_skill_gaps": [
+      "Power BI",
+      "SQL"
+    ],
+    "uncovered_skills": [],
+    "total_learning_hours": 16.0,
+    "status": "draft_pending_human_review",
+    "modules": [
+      {
+        "sequence": 1,
+        "module_id": "LM004",
+        "module_name": "Power BI Dashboard Development",
+        "skills": [
+          "Power BI",
+          "Data Visualization"
+        ],
+        "duration_hours": 8.0,
+        "prerequisites": [],
+        "delivery_mode": "self_paced"
+      },
+      {
+        "sequence": 2,
+        "module_id": "LM005",
+        "module_name": "Advanced SQL for Analytics",
+        "skills": [
+          "SQL"
+        ],
+        "duration_hours": 8.0,
+        "prerequisites": [],
+        "delivery_mode": "instructor_led"
+      }
+    ]
+  },
+  {
+    "plan_id": "PLAN-JC003",
+    "plan_version": "1.0",
+    "employee_id": "EMP003",
+    "case_id": "JC003",
+    "journey_type": "onboarding",
+    "target_role": "Cloud Engineer",
+    "target_completion_date": "2027-01-20",
+    "as_of_date": "2026-12-12",
+    "identified_skill_gaps": [
+      "Cloud Fundamentals",
+      "Git",
+      "Networking"
+    ],
+    "uncovered_skills": [],
+    "total_learning_hours": 23.0,
+    "status": "draft_pending_human_review",
+    "modules": [
+      {
+        "sequence": 1,
+        "module_id": "LM002",
+        "module_name": "Git and Collaborative Development",
+        "skills": [
+          "Git",
+          "Code Review"
+        ],
+        "duration_hours": 5.0,
+        "prerequisites": [],
+        "delivery_mode": "self_paced"
+      },
+      {
+        "sequence": 2,
+        "module_id": "LM007",
+        "module_name": "Linux and Cloud Networking",
+        "skills": [
+          "Linux",
+          "Networking"
+        ],
+        "duration_hours": 8.0,
+        "prerequisites": [],
+        "delivery_mode": "self_paced"
+      },
+      {
+        "sequence": 3,
+        "module_id": "LM008",
+        "module_name": "Cloud Infrastructure and Monitoring",
+        "skills": [
+          "Cloud Fundamentals",
+          "Cloud Monitoring"
+        ],
+        "duration_hours": 10.0,
+        "prerequisites": [
+          "LM007"
+        ],
+        "delivery_mode": "instructor_led"
+      }
+    ]
+  },
+  {
+    "plan_id": "PLAN-JC004",
+    "plan_version": "1.0",
+    "employee_id": "EMP004",
+    "case_id": "JC004",
+    "journey_type": "promotion",
+    "target_role": "Senior Software Engineer",
+    "target_completion_date": "2027-03-31",
+    "as_of_date": "2026-12-12",
+    "identified_skill_gaps": [
+      "Code Review",
+      "Mentoring",
+      "System Design"
+    ],
+    "uncovered_skills": [],
+    "total_learning_hours": 35.0,
+    "status": "draft_pending_human_review",
+    "modules": [
+      {
+        "sequence": 1,
+        "module_id": "LM001",
+        "module_name": "Java and Object-Oriented Programming",
+        "skills": [
+          "Java",
+          "OOP"
+        ],
+        "duration_hours": 8.0,
+        "prerequisites": [],
+        "delivery_mode": "self_paced"
+      },
+      {
+        "sequence": 2,
+        "module_id": "LM002",
+        "module_name": "Git and Collaborative Development",
+        "skills": [
+          "Git",
+          "Code Review"
+        ],
+        "duration_hours": 5.0,
+        "prerequisites": [],
+        "delivery_mode": "self_paced"
+      },
+      {
+        "sequence": 3,
+        "module_id": "LM003",
+        "module_name": "REST API Development and Testing",
+        "skills": [
+          "REST APIs",
+          "Unit Testing"
+        ],
+        "duration_hours": 10.0,
+        "prerequisites": [
+          "LM001"
+        ],
+        "delivery_mode": "instructor_led"
+      },
+      {
+        "sequence": 4,
+        "module_id": "LM009",
+        "module_name": "System Design and Technical Leadership",
+        "skills": [
+          "System Design",
+          "Mentoring"
+        ],
+        "duration_hours": 12.0,
+        "prerequisites": [
+          "LM003"
+        ],
+        "delivery_mode": "instructor_led"
+      }
+    ]
+  },
+  {
+    "plan_id": "PLAN-JC005",
+    "plan_version": "1.0",
+    "employee_id": "EMP005",
+    "case_id": "JC005",
+    "journey_type": "promotion",
+    "target_role": "Senior Data Analyst",
+    "target_completion_date": "2027-03-31",
+    "as_of_date": "2026-12-12",
+    "identified_skill_gaps": [
+      "Advanced Statistics",
+      "Data Storytelling",
+      "Python",
+      "Stakeholder Management"
+    ],
+    "uncovered_skills": [
+      "Python",
+      "Stakeholder Management"
+    ],
+    "total_learning_hours": 20.0,
+    "status": "draft_pending_human_review",
+    "modules": [
+      {
+        "sequence": 1,
+        "module_id": "LM005",
+        "module_name": "Advanced SQL for Analytics",
+        "skills": [
+          "SQL"
+        ],
+        "duration_hours": 8.0,
+        "prerequisites": [],
+        "delivery_mode": "instructor_led"
+      },
+      {
+        "sequence": 2,
+        "module_id": "LM006",
+        "module_name": "Advanced Statistics and Data Storytelling",
+        "skills": [
+          "Advanced Statistics",
+          "Data Storytelling"
+        ],
+        "duration_hours": 12.0,
+        "prerequisites": [
+          "LM005"
+        ],
+        "delivery_mode": "instructor_led"
+      }
+    ]
+  },
+  {
+    "plan_id": "PLAN-JC006",
+    "plan_version": "1.0",
+    "employee_id": "EMP006",
+    "case_id": "JC006",
+    "journey_type": "promotion",
+    "target_role": "Senior Cloud Engineer",
+    "target_completion_date": "2027-03-31",
+    "as_of_date": "2026-12-12",
+    "identified_skill_gaps": [
+      "Cloud Architecture",
+      "Kubernetes",
+      "Terraform"
+    ],
+    "uncovered_skills": [
+      "Cloud Architecture"
+    ],
+    "total_learning_hours": 30.0,
+    "status": "draft_pending_human_review",
+    "modules": [
+      {
+        "sequence": 1,
+        "module_id": "LM007",
+        "module_name": "Linux and Cloud Networking",
+        "skills": [
+          "Linux",
+          "Networking"
+        ],
+        "duration_hours": 8.0,
+        "prerequisites": [],
+        "delivery_mode": "self_paced"
+      },
+      {
+        "sequence": 2,
+        "module_id": "LM010",
+        "module_name": "Kubernetes and Helm Fundamentals",
+        "skills": [
+          "Kubernetes",
+          "Helm"
+        ],
+        "duration_hours": 12.0,
+        "prerequisites": [
+          "LM007"
+        ],
+        "delivery_mode": "hands_on"
+      },
+      {
+        "sequence": 3,
+        "module_id": "LM012",
+        "module_name": "Terraform and CI/CD Automation",
+        "skills": [
+          "Terraform",
+          "CI/CD"
+        ],
+        "duration_hours": 10.0,
+        "prerequisites": [
+          "LM007"
+        ],
+        "delivery_mode": "hands_on"
+      }
+    ]
+  },
+  {
+    "plan_id": "PLAN-JC007",
+    "plan_version": "1.0",
+    "employee_id": "EMP007",
+    "case_id": "JC007",
+    "journey_type": "work_stack",
+    "target_role": "Backend Engineer - Kubernetes Platform",
+    "target_completion_date": "2027-02-15",
+    "as_of_date": "2026-12-12",
+    "identified_skill_gaps": [
+      "docker",
+      "helm",
+      "kubernetes",
+      "microservices"
+    ],
+    "uncovered_skills": [
+      "docker",
+      "microservices"
+    ],
+    "total_learning_hours": 20.0,
+    "status": "draft_pending_human_review",
+    "modules": [
+      {
+        "sequence": 1,
+        "module_id": "LM007",
+        "module_name": "Linux and Cloud Networking",
+        "skills": [
+          "Linux",
+          "Networking"
+        ],
+        "duration_hours": 8.0,
+        "prerequisites": [],
+        "delivery_mode": "self_paced"
+      },
+      {
+        "sequence": 2,
+        "module_id": "LM010",
+        "module_name": "Kubernetes and Helm Fundamentals",
+        "skills": [
+          "Kubernetes",
+          "Helm"
+        ],
+        "duration_hours": 12.0,
+        "prerequisites": [
+          "LM007"
+        ],
+        "delivery_mode": "hands_on"
+      }
+    ],
+    "business_priority": "High",
+    "required_by": "2027-01-15",
+    "requirement_approval_status": "Pending manager review",
+    "recommendation_status": "provisional_pending_manager_or_sme_confirmation"
+  },
+  {
+    "plan_id": "PLAN-JC008",
+    "plan_version": "1.0",
+    "employee_id": "EMP008",
+    "case_id": "JC008",
+    "journey_type": "work_stack",
+    "target_role": "Data Scientist - MLOps Platform",
+    "target_completion_date": "2027-02-28",
+    "as_of_date": "2026-12-12",
+    "identified_skill_gaps": [
+      "mlflow",
+      "model deployment",
+      "model monitoring",
+      "model versioning"
+    ],
+    "uncovered_skills": [
+      "model monitoring",
+      "model versioning"
+    ],
+    "total_learning_hours": 12.0,
+    "status": "draft_pending_human_review",
+    "modules": [
+      {
+        "sequence": 1,
+        "module_id": "LM011",
+        "module_name": "MLflow and Model Deployment",
+        "skills": [
+          "MLflow",
+          "Model Deployment"
+        ],
+        "duration_hours": 12.0,
+        "prerequisites": [],
+        "delivery_mode": "hands_on"
+      }
+    ],
+    "business_priority": "High",
+    "required_by": "2027-01-20",
+    "requirement_approval_status": "Pending SME review",
+    "recommendation_status": "provisional_pending_manager_or_sme_confirmation"
+  },
+  {
+    "plan_id": "PLAN-JC009",
+    "plan_version": "1.0",
+    "employee_id": "EMP009",
+    "case_id": "JC009",
+    "journey_type": "work_stack",
+    "target_role": "DevOps Engineer - Cloud Native Platform",
+    "target_completion_date": "2027-02-10",
+    "as_of_date": "2026-12-12",
+    "identified_skill_gaps": [
+      "advanced ci/cd",
+      "infrastructure automation",
+      "kubernetes",
+      "terraform"
+    ],
+    "uncovered_skills": [
+      "advanced ci/cd",
+      "infrastructure automation"
+    ],
+    "total_learning_hours": 30.0,
+    "status": "draft_pending_human_review",
+    "modules": [
+      {
+        "sequence": 1,
+        "module_id": "LM007",
+        "module_name": "Linux and Cloud Networking",
+        "skills": [
+          "Linux",
+          "Networking"
+        ],
+        "duration_hours": 8.0,
+        "prerequisites": [],
+        "delivery_mode": "self_paced"
+      },
+      {
+        "sequence": 2,
+        "module_id": "LM010",
+        "module_name": "Kubernetes and Helm Fundamentals",
+        "skills": [
+          "Kubernetes",
+          "Helm"
+        ],
+        "duration_hours": 12.0,
+        "prerequisites": [
+          "LM007"
+        ],
+        "delivery_mode": "hands_on"
+      },
+      {
+        "sequence": 3,
+        "module_id": "LM012",
+        "module_name": "Terraform and CI/CD Automation",
+        "skills": [
+          "Terraform",
+          "CI/CD"
+        ],
+        "duration_hours": 10.0,
+        "prerequisites": [
+          "LM007"
+        ],
+        "delivery_mode": "hands_on"
+      }
+    ],
+    "business_priority": "Critical",
+    "required_by": "2027-01-10",
+    "requirement_approval_status": "Pending manager review",
+    "recommendation_status": "provisional_pending_manager_or_sme_confirmation"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "project_name": "AAS Assignment I",
+  "as_of_date": "2026-12-12",
+  "feature_version": "1.1",
+  "plan_version": "1.0",
+  "schedule_version": "1.0",
+  "max_schedule_weeks": 26,
+  "operational_database": "data/operational_store/aas_operational.db",
+  "document_database": "data/vector_store/document_store.sqlite"
+}

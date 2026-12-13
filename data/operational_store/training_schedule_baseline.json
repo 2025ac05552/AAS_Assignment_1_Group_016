@@ -1,0 +1,1174 @@
+[
+  {
+    "employee_id": "EMP001",
+    "case_id": "JC001",
+    "plan_id": "PLAN-JC001",
+    "week_start": "2026-12-14",
+    "week_end": "2026-12-20",
+    "capacity_hours": 8.0,
+    "capacity_components": {
+      "base_hours": 8.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 8.0,
+    "allocations": [
+      {
+        "module_id": "LM001",
+        "module_name": "Java and Object-Oriented Programming",
+        "hours": 8.0,
+        "module_complete_this_week": true
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM002",
+      "LM003"
+    ]
+  },
+  {
+    "employee_id": "EMP001",
+    "case_id": "JC001",
+    "plan_id": "PLAN-JC001",
+    "week_start": "2026-12-21",
+    "week_end": "2026-12-27",
+    "capacity_hours": 8.0,
+    "capacity_components": {
+      "base_hours": 8.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 8.0,
+    "allocations": [
+      {
+        "module_id": "LM002",
+        "module_name": "Git and Collaborative Development",
+        "hours": 5.0,
+        "module_complete_this_week": true
+      },
+      {
+        "module_id": "LM003",
+        "module_name": "REST API Development and Testing",
+        "hours": 3.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM003"
+    ]
+  },
+  {
+    "employee_id": "EMP001",
+    "case_id": "JC001",
+    "plan_id": "PLAN-JC001",
+    "week_start": "2026-12-28",
+    "week_end": "2027-01-03",
+    "capacity_hours": 8.0,
+    "capacity_components": {
+      "base_hours": 8.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 7.0,
+    "allocations": [
+      {
+        "module_id": "LM003",
+        "module_name": "REST API Development and Testing",
+        "hours": 7.0,
+        "module_complete_this_week": true
+      }
+    ],
+    "unscheduled_module_ids": []
+  },
+  {
+    "employee_id": "EMP002",
+    "case_id": "JC002",
+    "plan_id": "PLAN-JC002",
+    "week_start": "2026-12-14",
+    "week_end": "2026-12-20",
+    "capacity_hours": 7.0,
+    "capacity_components": {
+      "base_hours": 7.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 7.0,
+    "allocations": [
+      {
+        "module_id": "LM004",
+        "module_name": "Power BI Dashboard Development",
+        "hours": 7.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM004",
+      "LM005"
+    ]
+  },
+  {
+    "employee_id": "EMP002",
+    "case_id": "JC002",
+    "plan_id": "PLAN-JC002",
+    "week_start": "2026-12-21",
+    "week_end": "2026-12-27",
+    "capacity_hours": 7.0,
+    "capacity_components": {
+      "base_hours": 7.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 7.0,
+    "allocations": [
+      {
+        "module_id": "LM004",
+        "module_name": "Power BI Dashboard Development",
+        "hours": 1.0,
+        "module_complete_this_week": true
+      },
+      {
+        "module_id": "LM005",
+        "module_name": "Advanced SQL for Analytics",
+        "hours": 6.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM005"
+    ]
+  },
+  {
+    "employee_id": "EMP002",
+    "case_id": "JC002",
+    "plan_id": "PLAN-JC002",
+    "week_start": "2026-12-28",
+    "week_end": "2027-01-03",
+    "capacity_hours": 7.0,
+    "capacity_components": {
+      "base_hours": 7.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 2.0,
+    "allocations": [
+      {
+        "module_id": "LM005",
+        "module_name": "Advanced SQL for Analytics",
+        "hours": 2.0,
+        "module_complete_this_week": true
+      }
+    ],
+    "unscheduled_module_ids": []
+  },
+  {
+    "employee_id": "EMP003",
+    "case_id": "JC003",
+    "plan_id": "PLAN-JC003",
+    "week_start": "2026-12-14",
+    "week_end": "2026-12-20",
+    "capacity_hours": 8.0,
+    "capacity_components": {
+      "base_hours": 8.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 8.0,
+    "allocations": [
+      {
+        "module_id": "LM002",
+        "module_name": "Git and Collaborative Development",
+        "hours": 5.0,
+        "module_complete_this_week": true
+      },
+      {
+        "module_id": "LM007",
+        "module_name": "Linux and Cloud Networking",
+        "hours": 3.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM007",
+      "LM008"
+    ]
+  },
+  {
+    "employee_id": "EMP003",
+    "case_id": "JC003",
+    "plan_id": "PLAN-JC003",
+    "week_start": "2026-12-21",
+    "week_end": "2026-12-27",
+    "capacity_hours": 8.0,
+    "capacity_components": {
+      "base_hours": 8.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 8.0,
+    "allocations": [
+      {
+        "module_id": "LM007",
+        "module_name": "Linux and Cloud Networking",
+        "hours": 5.0,
+        "module_complete_this_week": true
+      },
+      {
+        "module_id": "LM008",
+        "module_name": "Cloud Infrastructure and Monitoring",
+        "hours": 3.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM008"
+    ]
+  },
+  {
+    "employee_id": "EMP003",
+    "case_id": "JC003",
+    "plan_id": "PLAN-JC003",
+    "week_start": "2026-12-28",
+    "week_end": "2027-01-03",
+    "capacity_hours": 8.0,
+    "capacity_components": {
+      "base_hours": 8.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 7.0,
+    "allocations": [
+      {
+        "module_id": "LM008",
+        "module_name": "Cloud Infrastructure and Monitoring",
+        "hours": 7.0,
+        "module_complete_this_week": true
+      }
+    ],
+    "unscheduled_module_ids": []
+  },
+  {
+    "employee_id": "EMP004",
+    "case_id": "JC004",
+    "plan_id": "PLAN-JC004",
+    "week_start": "2026-12-14",
+    "week_end": "2026-12-20",
+    "capacity_hours": 5.0,
+    "capacity_components": {
+      "base_hours": 5.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 5.0,
+    "allocations": [
+      {
+        "module_id": "LM001",
+        "module_name": "Java and Object-Oriented Programming",
+        "hours": 5.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM001",
+      "LM002",
+      "LM003",
+      "LM009"
+    ]
+  },
+  {
+    "employee_id": "EMP004",
+    "case_id": "JC004",
+    "plan_id": "PLAN-JC004",
+    "week_start": "2026-12-21",
+    "week_end": "2026-12-27",
+    "capacity_hours": 5.0,
+    "capacity_components": {
+      "base_hours": 5.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 5.0,
+    "allocations": [
+      {
+        "module_id": "LM001",
+        "module_name": "Java and Object-Oriented Programming",
+        "hours": 3.0,
+        "module_complete_this_week": true
+      },
+      {
+        "module_id": "LM002",
+        "module_name": "Git and Collaborative Development",
+        "hours": 2.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM002",
+      "LM003",
+      "LM009"
+    ]
+  },
+  {
+    "employee_id": "EMP004",
+    "case_id": "JC004",
+    "plan_id": "PLAN-JC004",
+    "week_start": "2026-12-28",
+    "week_end": "2027-01-03",
+    "capacity_hours": 5.0,
+    "capacity_components": {
+      "base_hours": 5.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 5.0,
+    "allocations": [
+      {
+        "module_id": "LM002",
+        "module_name": "Git and Collaborative Development",
+        "hours": 3.0,
+        "module_complete_this_week": true
+      },
+      {
+        "module_id": "LM003",
+        "module_name": "REST API Development and Testing",
+        "hours": 2.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM003",
+      "LM009"
+    ]
+  },
+  {
+    "employee_id": "EMP004",
+    "case_id": "JC004",
+    "plan_id": "PLAN-JC004",
+    "week_start": "2027-01-04",
+    "week_end": "2027-01-10",
+    "capacity_hours": 5.0,
+    "capacity_components": {
+      "base_hours": 5.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 5.0,
+    "allocations": [
+      {
+        "module_id": "LM003",
+        "module_name": "REST API Development and Testing",
+        "hours": 5.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM003",
+      "LM009"
+    ]
+  },
+  {
+    "employee_id": "EMP004",
+    "case_id": "JC004",
+    "plan_id": "PLAN-JC004",
+    "week_start": "2027-01-11",
+    "week_end": "2027-01-17",
+    "capacity_hours": 5.0,
+    "capacity_components": {
+      "base_hours": 5.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 5.0,
+    "allocations": [
+      {
+        "module_id": "LM003",
+        "module_name": "REST API Development and Testing",
+        "hours": 3.0,
+        "module_complete_this_week": true
+      },
+      {
+        "module_id": "LM009",
+        "module_name": "System Design and Technical Leadership",
+        "hours": 2.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM009"
+    ]
+  },
+  {
+    "employee_id": "EMP004",
+    "case_id": "JC004",
+    "plan_id": "PLAN-JC004",
+    "week_start": "2027-01-18",
+    "week_end": "2027-01-24",
+    "capacity_hours": 5.0,
+    "capacity_components": {
+      "base_hours": 5.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 5.0,
+    "allocations": [
+      {
+        "module_id": "LM009",
+        "module_name": "System Design and Technical Leadership",
+        "hours": 5.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM009"
+    ]
+  },
+  {
+    "employee_id": "EMP004",
+    "case_id": "JC004",
+    "plan_id": "PLAN-JC004",
+    "week_start": "2027-01-25",
+    "week_end": "2027-01-31",
+    "capacity_hours": 5.0,
+    "capacity_components": {
+      "base_hours": 5.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 5.0,
+    "allocations": [
+      {
+        "module_id": "LM009",
+        "module_name": "System Design and Technical Leadership",
+        "hours": 5.0,
+        "module_complete_this_week": true
+      }
+    ],
+    "unscheduled_module_ids": []
+  },
+  {
+    "employee_id": "EMP005",
+    "case_id": "JC005",
+    "plan_id": "PLAN-JC005",
+    "week_start": "2026-12-14",
+    "week_end": "2026-12-20",
+    "capacity_hours": 6.0,
+    "capacity_components": {
+      "base_hours": 6.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 6.0,
+    "allocations": [
+      {
+        "module_id": "LM005",
+        "module_name": "Advanced SQL for Analytics",
+        "hours": 6.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM005",
+      "LM006"
+    ]
+  },
+  {
+    "employee_id": "EMP005",
+    "case_id": "JC005",
+    "plan_id": "PLAN-JC005",
+    "week_start": "2026-12-21",
+    "week_end": "2026-12-27",
+    "capacity_hours": 6.0,
+    "capacity_components": {
+      "base_hours": 6.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 6.0,
+    "allocations": [
+      {
+        "module_id": "LM005",
+        "module_name": "Advanced SQL for Analytics",
+        "hours": 2.0,
+        "module_complete_this_week": true
+      },
+      {
+        "module_id": "LM006",
+        "module_name": "Advanced Statistics and Data Storytelling",
+        "hours": 4.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM006"
+    ]
+  },
+  {
+    "employee_id": "EMP005",
+    "case_id": "JC005",
+    "plan_id": "PLAN-JC005",
+    "week_start": "2026-12-28",
+    "week_end": "2027-01-03",
+    "capacity_hours": 6.0,
+    "capacity_components": {
+      "base_hours": 6.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 6.0,
+    "allocations": [
+      {
+        "module_id": "LM006",
+        "module_name": "Advanced Statistics and Data Storytelling",
+        "hours": 6.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM006"
+    ]
+  },
+  {
+    "employee_id": "EMP005",
+    "case_id": "JC005",
+    "plan_id": "PLAN-JC005",
+    "week_start": "2027-01-04",
+    "week_end": "2027-01-10",
+    "capacity_hours": 6.0,
+    "capacity_components": {
+      "base_hours": 6.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 2.0,
+    "allocations": [
+      {
+        "module_id": "LM006",
+        "module_name": "Advanced Statistics and Data Storytelling",
+        "hours": 2.0,
+        "module_complete_this_week": true
+      }
+    ],
+    "unscheduled_module_ids": []
+  },
+  {
+    "employee_id": "EMP006",
+    "case_id": "JC006",
+    "plan_id": "PLAN-JC006",
+    "week_start": "2026-12-14",
+    "week_end": "2026-12-20",
+    "capacity_hours": 5.0,
+    "capacity_components": {
+      "base_hours": 5.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 5.0,
+    "allocations": [
+      {
+        "module_id": "LM007",
+        "module_name": "Linux and Cloud Networking",
+        "hours": 5.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM007",
+      "LM010",
+      "LM012"
+    ]
+  },
+  {
+    "employee_id": "EMP006",
+    "case_id": "JC006",
+    "plan_id": "PLAN-JC006",
+    "week_start": "2026-12-21",
+    "week_end": "2026-12-27",
+    "capacity_hours": 5.0,
+    "capacity_components": {
+      "base_hours": 5.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 5.0,
+    "allocations": [
+      {
+        "module_id": "LM007",
+        "module_name": "Linux and Cloud Networking",
+        "hours": 3.0,
+        "module_complete_this_week": true
+      },
+      {
+        "module_id": "LM010",
+        "module_name": "Kubernetes and Helm Fundamentals",
+        "hours": 2.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM010",
+      "LM012"
+    ]
+  },
+  {
+    "employee_id": "EMP006",
+    "case_id": "JC006",
+    "plan_id": "PLAN-JC006",
+    "week_start": "2026-12-28",
+    "week_end": "2027-01-03",
+    "capacity_hours": 5.0,
+    "capacity_components": {
+      "base_hours": 5.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 5.0,
+    "allocations": [
+      {
+        "module_id": "LM010",
+        "module_name": "Kubernetes and Helm Fundamentals",
+        "hours": 5.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM010",
+      "LM012"
+    ]
+  },
+  {
+    "employee_id": "EMP006",
+    "case_id": "JC006",
+    "plan_id": "PLAN-JC006",
+    "week_start": "2027-01-04",
+    "week_end": "2027-01-10",
+    "capacity_hours": 5.0,
+    "capacity_components": {
+      "base_hours": 5.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 5.0,
+    "allocations": [
+      {
+        "module_id": "LM010",
+        "module_name": "Kubernetes and Helm Fundamentals",
+        "hours": 5.0,
+        "module_complete_this_week": true
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM012"
+    ]
+  },
+  {
+    "employee_id": "EMP006",
+    "case_id": "JC006",
+    "plan_id": "PLAN-JC006",
+    "week_start": "2027-01-11",
+    "week_end": "2027-01-17",
+    "capacity_hours": 5.0,
+    "capacity_components": {
+      "base_hours": 5.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 5.0,
+    "allocations": [
+      {
+        "module_id": "LM012",
+        "module_name": "Terraform and CI/CD Automation",
+        "hours": 5.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM012"
+    ]
+  },
+  {
+    "employee_id": "EMP006",
+    "case_id": "JC006",
+    "plan_id": "PLAN-JC006",
+    "week_start": "2027-01-18",
+    "week_end": "2027-01-24",
+    "capacity_hours": 5.0,
+    "capacity_components": {
+      "base_hours": 5.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 5.0,
+    "allocations": [
+      {
+        "module_id": "LM012",
+        "module_name": "Terraform and CI/CD Automation",
+        "hours": 5.0,
+        "module_complete_this_week": true
+      }
+    ],
+    "unscheduled_module_ids": []
+  },
+  {
+    "employee_id": "EMP007",
+    "case_id": "JC007",
+    "plan_id": "PLAN-JC007",
+    "week_start": "2026-12-14",
+    "week_end": "2026-12-20",
+    "capacity_hours": 4.0,
+    "capacity_components": {
+      "base_hours": 4.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 4.0,
+    "allocations": [
+      {
+        "module_id": "LM007",
+        "module_name": "Linux and Cloud Networking",
+        "hours": 4.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM007",
+      "LM010"
+    ]
+  },
+  {
+    "employee_id": "EMP007",
+    "case_id": "JC007",
+    "plan_id": "PLAN-JC007",
+    "week_start": "2026-12-21",
+    "week_end": "2026-12-27",
+    "capacity_hours": 4.0,
+    "capacity_components": {
+      "base_hours": 4.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 4.0,
+    "allocations": [
+      {
+        "module_id": "LM007",
+        "module_name": "Linux and Cloud Networking",
+        "hours": 4.0,
+        "module_complete_this_week": true
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM010"
+    ]
+  },
+  {
+    "employee_id": "EMP007",
+    "case_id": "JC007",
+    "plan_id": "PLAN-JC007",
+    "week_start": "2026-12-28",
+    "week_end": "2027-01-03",
+    "capacity_hours": 4.0,
+    "capacity_components": {
+      "base_hours": 4.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 4.0,
+    "allocations": [
+      {
+        "module_id": "LM010",
+        "module_name": "Kubernetes and Helm Fundamentals",
+        "hours": 4.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM010"
+    ]
+  },
+  {
+    "employee_id": "EMP007",
+    "case_id": "JC007",
+    "plan_id": "PLAN-JC007",
+    "week_start": "2027-01-04",
+    "week_end": "2027-01-10",
+    "capacity_hours": 4.0,
+    "capacity_components": {
+      "base_hours": 4.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 4.0,
+    "allocations": [
+      {
+        "module_id": "LM010",
+        "module_name": "Kubernetes and Helm Fundamentals",
+        "hours": 4.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM010"
+    ]
+  },
+  {
+    "employee_id": "EMP007",
+    "case_id": "JC007",
+    "plan_id": "PLAN-JC007",
+    "week_start": "2027-01-11",
+    "week_end": "2027-01-17",
+    "capacity_hours": 4.0,
+    "capacity_components": {
+      "base_hours": 4.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 4.0,
+    "allocations": [
+      {
+        "module_id": "LM010",
+        "module_name": "Kubernetes and Helm Fundamentals",
+        "hours": 4.0,
+        "module_complete_this_week": true
+      }
+    ],
+    "unscheduled_module_ids": []
+  },
+  {
+    "employee_id": "EMP008",
+    "case_id": "JC008",
+    "plan_id": "PLAN-JC008",
+    "week_start": "2026-12-14",
+    "week_end": "2026-12-20",
+    "capacity_hours": 5.0,
+    "capacity_components": {
+      "base_hours": 5.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 5.0,
+    "allocations": [
+      {
+        "module_id": "LM011",
+        "module_name": "MLflow and Model Deployment",
+        "hours": 5.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM011"
+    ]
+  },
+  {
+    "employee_id": "EMP008",
+    "case_id": "JC008",
+    "plan_id": "PLAN-JC008",
+    "week_start": "2026-12-21",
+    "week_end": "2026-12-27",
+    "capacity_hours": 5.0,
+    "capacity_components": {
+      "base_hours": 5.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 5.0,
+    "allocations": [
+      {
+        "module_id": "LM011",
+        "module_name": "MLflow and Model Deployment",
+        "hours": 5.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM011"
+    ]
+  },
+  {
+    "employee_id": "EMP008",
+    "case_id": "JC008",
+    "plan_id": "PLAN-JC008",
+    "week_start": "2026-12-28",
+    "week_end": "2027-01-03",
+    "capacity_hours": 5.0,
+    "capacity_components": {
+      "base_hours": 5.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 2.0,
+    "allocations": [
+      {
+        "module_id": "LM011",
+        "module_name": "MLflow and Model Deployment",
+        "hours": 2.0,
+        "module_complete_this_week": true
+      }
+    ],
+    "unscheduled_module_ids": []
+  },
+  {
+    "employee_id": "EMP009",
+    "case_id": "JC009",
+    "plan_id": "PLAN-JC009",
+    "week_start": "2026-12-14",
+    "week_end": "2026-12-20",
+    "capacity_hours": 3.0,
+    "capacity_components": {
+      "base_hours": 3.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 3.0,
+    "allocations": [
+      {
+        "module_id": "LM007",
+        "module_name": "Linux and Cloud Networking",
+        "hours": 3.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM007",
+      "LM010",
+      "LM012"
+    ]
+  },
+  {
+    "employee_id": "EMP009",
+    "case_id": "JC009",
+    "plan_id": "PLAN-JC009",
+    "week_start": "2026-12-21",
+    "week_end": "2026-12-27",
+    "capacity_hours": 3.0,
+    "capacity_components": {
+      "base_hours": 3.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 3.0,
+    "allocations": [
+      {
+        "module_id": "LM007",
+        "module_name": "Linux and Cloud Networking",
+        "hours": 3.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM007",
+      "LM010",
+      "LM012"
+    ]
+  },
+  {
+    "employee_id": "EMP009",
+    "case_id": "JC009",
+    "plan_id": "PLAN-JC009",
+    "week_start": "2026-12-28",
+    "week_end": "2027-01-03",
+    "capacity_hours": 3.0,
+    "capacity_components": {
+      "base_hours": 3.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 3.0,
+    "allocations": [
+      {
+        "module_id": "LM007",
+        "module_name": "Linux and Cloud Networking",
+        "hours": 2.0,
+        "module_complete_this_week": true
+      },
+      {
+        "module_id": "LM010",
+        "module_name": "Kubernetes and Helm Fundamentals",
+        "hours": 1.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM010",
+      "LM012"
+    ]
+  },
+  {
+    "employee_id": "EMP009",
+    "case_id": "JC009",
+    "plan_id": "PLAN-JC009",
+    "week_start": "2027-01-04",
+    "week_end": "2027-01-10",
+    "capacity_hours": 3.0,
+    "capacity_components": {
+      "base_hours": 3.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 3.0,
+    "allocations": [
+      {
+        "module_id": "LM010",
+        "module_name": "Kubernetes and Helm Fundamentals",
+        "hours": 3.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM010",
+      "LM012"
+    ]
+  },
+  {
+    "employee_id": "EMP009",
+    "case_id": "JC009",
+    "plan_id": "PLAN-JC009",
+    "week_start": "2027-01-11",
+    "week_end": "2027-01-17",
+    "capacity_hours": 3.0,
+    "capacity_components": {
+      "base_hours": 3.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 3.0,
+    "allocations": [
+      {
+        "module_id": "LM010",
+        "module_name": "Kubernetes and Helm Fundamentals",
+        "hours": 3.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM010",
+      "LM012"
+    ]
+  },
+  {
+    "employee_id": "EMP009",
+    "case_id": "JC009",
+    "plan_id": "PLAN-JC009",
+    "week_start": "2027-01-18",
+    "week_end": "2027-01-24",
+    "capacity_hours": 3.0,
+    "capacity_components": {
+      "base_hours": 3.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 3.0,
+    "allocations": [
+      {
+        "module_id": "LM010",
+        "module_name": "Kubernetes and Helm Fundamentals",
+        "hours": 3.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM010",
+      "LM012"
+    ]
+  },
+  {
+    "employee_id": "EMP009",
+    "case_id": "JC009",
+    "plan_id": "PLAN-JC009",
+    "week_start": "2027-01-25",
+    "week_end": "2027-01-31",
+    "capacity_hours": 3.0,
+    "capacity_components": {
+      "base_hours": 3.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 3.0,
+    "allocations": [
+      {
+        "module_id": "LM010",
+        "module_name": "Kubernetes and Helm Fundamentals",
+        "hours": 2.0,
+        "module_complete_this_week": true
+      },
+      {
+        "module_id": "LM012",
+        "module_name": "Terraform and CI/CD Automation",
+        "hours": 1.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM012"
+    ]
+  },
+  {
+    "employee_id": "EMP009",
+    "case_id": "JC009",
+    "plan_id": "PLAN-JC009",
+    "week_start": "2027-02-01",
+    "week_end": "2027-02-07",
+    "capacity_hours": 3.0,
+    "capacity_components": {
+      "base_hours": 3.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 3.0,
+    "allocations": [
+      {
+        "module_id": "LM012",
+        "module_name": "Terraform and CI/CD Automation",
+        "hours": 3.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM012"
+    ]
+  },
+  {
+    "employee_id": "EMP009",
+    "case_id": "JC009",
+    "plan_id": "PLAN-JC009",
+    "week_start": "2027-02-08",
+    "week_end": "2027-02-14",
+    "capacity_hours": 3.0,
+    "capacity_components": {
+      "base_hours": 3.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 3.0,
+    "allocations": [
+      {
+        "module_id": "LM012",
+        "module_name": "Terraform and CI/CD Automation",
+        "hours": 3.0,
+        "module_complete_this_week": false
+      }
+    ],
+    "unscheduled_module_ids": [
+      "LM012"
+    ]
+  },
+  {
+    "employee_id": "EMP009",
+    "case_id": "JC009",
+    "plan_id": "PLAN-JC009",
+    "week_start": "2027-02-15",
+    "week_end": "2027-02-21",
+    "capacity_hours": 3.0,
+    "capacity_components": {
+      "base_hours": 3.0,
+      "leave_reduction": 0.0,
+      "event_adjustment": 0.0
+    },
+    "scheduled_hours": 3.0,
+    "allocations": [
+      {
+        "module_id": "LM012",
+        "module_name": "Terraform and CI/CD Automation",
+        "hours": 3.0,
+        "module_complete_this_week": true
+      }
+    ],
+    "unscheduled_module_ids": []
+  }
+]

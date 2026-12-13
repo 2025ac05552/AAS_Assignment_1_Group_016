@@ -1,0 +1,86 @@
+﻿
+[
+    {
+        "requirement_id": "WS001",
+        "employee_id": "EMP007",
+        "project_id": "PD001",
+        "current_stack": [
+            "Python",
+            "REST APIs",
+            "SQL"
+        ],
+        "target_stack": [
+            "Python",
+            "Docker",
+            "Kubernetes",
+            "Helm",
+            "Microservices"
+        ],
+        "required_skills": [
+            "Docker",
+            "Kubernetes",
+            "Helm",
+            "Microservices"
+        ],
+        "priority": "High",
+        "required_by": "2027-01-15",
+        "source": "Project technical requirements",
+        "approval_status": "Pending manager review"
+    },
+    {
+        "requirement_id": "WS002",
+        "employee_id": "EMP008",
+        "project_id": "PD002",
+        "current_stack": [
+            "Python",
+            "Machine Learning",
+            "Pandas",
+            "Scikit-learn"
+        ],
+        "target_stack": [
+            "Python",
+            "MLflow",
+            "Model Versioning",
+            "Model Deployment",
+            "Model Monitoring"
+        ],
+        "required_skills": [
+            "MLflow",
+            "Model Versioning",
+            "Model Deployment",
+            "Model Monitoring"
+        ],
+        "priority": "High",
+        "required_by": "2027-01-20",
+        "source": "PoC technical requirements",
+        "approval_status": "Pending SME review"
+    },
+    {
+        "requirement_id": "WS003",
+        "employee_id": "EMP009",
+        "project_id": "PD003",
+        "current_stack": [
+            "Linux",
+            "Git",
+            "CI/CD",
+            "Docker"
+        ],
+        "target_stack": [
+            "Linux",
+            "Advanced CI/CD",
+            "Terraform",
+            "Kubernetes",
+            "Infrastructure Automation"
+        ],
+        "required_skills": [
+            "Advanced CI/CD",
+            "Terraform",
+            "Kubernetes",
+            "Infrastructure Automation"
+        ],
+        "priority": "Critical",
+        "required_by": "2027-01-10",
+        "source": "Project delivery requirements",
+        "approval_status": "Pending manager review"
+    }
+]

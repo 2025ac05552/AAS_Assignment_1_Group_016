@@ -1,0 +1,263 @@
+{
+  "schedule_version": "SCHED-20261212T114410090060Z",
+  "configured_version": "1.0",
+  "as_of_date": "2026-12-12",
+  "changed_inputs": [
+    "data\\operational_store\\learning_plans.json"
+  ],
+  "changes": [
+    {
+      "case_id": "JC002",
+      "week_start": "2026-12-21",
+      "baseline_capacity_hours": 7.0,
+      "updated_capacity_hours": 4.2,
+      "capacity_changed": true,
+      "allocations_changed": true,
+      "baseline_allocations": [
+        {
+          "module_id": "LM004",
+          "module_name": "Power BI Dashboard Development",
+          "hours": 1.0,
+          "module_complete_this_week": true
+        },
+        {
+          "module_id": "LM005",
+          "module_name": "Advanced SQL for Analytics",
+          "hours": 6.0,
+          "module_complete_this_week": false
+        }
+      ],
+      "updated_allocations": [
+        {
+          "module_id": "LM004",
+          "module_name": "Power BI Dashboard Development",
+          "hours": 1.0,
+          "module_complete_this_week": true
+        },
+        {
+          "module_id": "LM005",
+          "module_name": "Advanced SQL for Analytics",
+          "hours": 3.2,
+          "module_complete_this_week": false
+        }
+      ],
+      "reason": "Weekly capacity changed and training allocations were consequently adjusted."
+    },
+    {
+      "case_id": "JC002",
+      "week_start": "2026-12-28",
+      "baseline_capacity_hours": 7.0,
+      "updated_capacity_hours": 7.0,
+      "capacity_changed": false,
+      "allocations_changed": true,
+      "baseline_allocations": [
+        {
+          "module_id": "LM005",
+          "module_name": "Advanced SQL for Analytics",
+          "hours": 2.0,
+          "module_complete_this_week": true
+        }
+      ],
+      "updated_allocations": [
+        {
+          "module_id": "LM005",
+          "module_name": "Advanced SQL for Analytics",
+          "hours": 4.8,
+          "module_complete_this_week": true
+        }
+      ],
+      "reason": "Training allocations shifted because an earlier disruption changed unfinished-module carry-over; this week’s capacity was unchanged."
+    },
+    {
+      "case_id": "JC007",
+      "week_start": "2027-01-04",
+      "baseline_capacity_hours": 4.0,
+      "updated_capacity_hours": 2.0,
+      "capacity_changed": true,
+      "allocations_changed": true,
+      "baseline_allocations": [
+        {
+          "module_id": "LM010",
+          "module_name": "Kubernetes and Helm Fundamentals",
+          "hours": 4.0,
+          "module_complete_this_week": false
+        }
+      ],
+      "updated_allocations": [
+        {
+          "module_id": "LM010",
+          "module_name": "Kubernetes and Helm Fundamentals",
+          "hours": 2.0,
+          "module_complete_this_week": false
+        }
+      ],
+      "reason": "Weekly capacity changed and training allocations were consequently adjusted."
+    },
+    {
+      "case_id": "JC007",
+      "week_start": "2027-01-11",
+      "baseline_capacity_hours": 4.0,
+      "updated_capacity_hours": 4.0,
+      "capacity_changed": false,
+      "allocations_changed": true,
+      "baseline_allocations": [
+        {
+          "module_id": "LM010",
+          "module_name": "Kubernetes and Helm Fundamentals",
+          "hours": 4.0,
+          "module_complete_this_week": true
+        }
+      ],
+      "updated_allocations": [
+        {
+          "module_id": "LM010",
+          "module_name": "Kubernetes and Helm Fundamentals",
+          "hours": 4.0,
+          "module_complete_this_week": false
+        }
+      ],
+      "reason": "Training allocations shifted because an earlier disruption changed unfinished-module carry-over; this week’s capacity was unchanged."
+    },
+    {
+      "case_id": "JC007",
+      "week_start": "2027-01-18",
+      "baseline_capacity_hours": 4.0,
+      "updated_capacity_hours": 4.0,
+      "capacity_changed": false,
+      "allocations_changed": true,
+      "baseline_allocations": [],
+      "updated_allocations": [
+        {
+          "module_id": "LM010",
+          "module_name": "Kubernetes and Helm Fundamentals",
+          "hours": 2.0,
+          "module_complete_this_week": true
+        }
+      ],
+      "reason": "Training allocations shifted because an earlier disruption changed unfinished-module carry-over; this week’s capacity was unchanged."
+    },
+    {
+      "case_id": "JC009",
+      "week_start": "2027-01-18",
+      "baseline_capacity_hours": 3.0,
+      "updated_capacity_hours": 0.0,
+      "capacity_changed": true,
+      "allocations_changed": true,
+      "baseline_allocations": [
+        {
+          "module_id": "LM010",
+          "module_name": "Kubernetes and Helm Fundamentals",
+          "hours": 3.0,
+          "module_complete_this_week": false
+        }
+      ],
+      "updated_allocations": [],
+      "reason": "Weekly capacity changed and training allocations were consequently adjusted."
+    },
+    {
+      "case_id": "JC009",
+      "week_start": "2027-01-25",
+      "baseline_capacity_hours": 3.0,
+      "updated_capacity_hours": 3.0,
+      "capacity_changed": false,
+      "allocations_changed": true,
+      "baseline_allocations": [
+        {
+          "module_id": "LM010",
+          "module_name": "Kubernetes and Helm Fundamentals",
+          "hours": 2.0,
+          "module_complete_this_week": true
+        },
+        {
+          "module_id": "LM012",
+          "module_name": "Terraform and CI/CD Automation",
+          "hours": 1.0,
+          "module_complete_this_week": false
+        }
+      ],
+      "updated_allocations": [
+        {
+          "module_id": "LM010",
+          "module_name": "Kubernetes and Helm Fundamentals",
+          "hours": 3.0,
+          "module_complete_this_week": false
+        }
+      ],
+      "reason": "Training allocations shifted because an earlier disruption changed unfinished-module carry-over; this week’s capacity was unchanged."
+    },
+    {
+      "case_id": "JC009",
+      "week_start": "2027-02-01",
+      "baseline_capacity_hours": 3.0,
+      "updated_capacity_hours": 3.0,
+      "capacity_changed": false,
+      "allocations_changed": true,
+      "baseline_allocations": [
+        {
+          "module_id": "LM012",
+          "module_name": "Terraform and CI/CD Automation",
+          "hours": 3.0,
+          "module_complete_this_week": false
+        }
+      ],
+      "updated_allocations": [
+        {
+          "module_id": "LM010",
+          "module_name": "Kubernetes and Helm Fundamentals",
+          "hours": 2.0,
+          "module_complete_this_week": true
+        },
+        {
+          "module_id": "LM012",
+          "module_name": "Terraform and CI/CD Automation",
+          "hours": 1.0,
+          "module_complete_this_week": false
+        }
+      ],
+      "reason": "Training allocations shifted because an earlier disruption changed unfinished-module carry-over; this week’s capacity was unchanged."
+    },
+    {
+      "case_id": "JC009",
+      "week_start": "2027-02-15",
+      "baseline_capacity_hours": 3.0,
+      "updated_capacity_hours": 3.0,
+      "capacity_changed": false,
+      "allocations_changed": true,
+      "baseline_allocations": [
+        {
+          "module_id": "LM012",
+          "module_name": "Terraform and CI/CD Automation",
+          "hours": 3.0,
+          "module_complete_this_week": true
+        }
+      ],
+      "updated_allocations": [
+        {
+          "module_id": "LM012",
+          "module_name": "Terraform and CI/CD Automation",
+          "hours": 3.0,
+          "module_complete_this_week": false
+        }
+      ],
+      "reason": "Training allocations shifted because an earlier disruption changed unfinished-module carry-over; this week’s capacity was unchanged."
+    },
+    {
+      "case_id": "JC009",
+      "week_start": "2027-02-22",
+      "baseline_capacity_hours": 3.0,
+      "updated_capacity_hours": 3.0,
+      "capacity_changed": false,
+      "allocations_changed": true,
+      "baseline_allocations": [],
+      "updated_allocations": [
+        {
+          "module_id": "LM012",
+          "module_name": "Terraform and CI/CD Automation",
+          "hours": 3.0,
+          "module_complete_this_week": true
+        }
+      ],
+      "reason": "Training allocations shifted because an earlier disruption changed unfinished-module carry-over; this week’s capacity was unchanged."
+    }
+  ]
+}

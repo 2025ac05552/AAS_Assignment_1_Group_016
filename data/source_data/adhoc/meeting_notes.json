@@ -1,0 +1,33 @@
+﻿
+[
+  {
+    "document_id": "MN001",
+    "employee_id": "EMP001",
+    "case_id": "JC001",
+    "meeting_date": "2026-12-03",
+    "document_type": "manager_meeting_notes",
+    "content": "The new engineer should first understand the backend architecture and team coding conventions. The manager expects the employee to participate in code reviews and understand incident escalation before taking independent production tasks.",
+    "source_owner": "MGR001",
+    "approval_status": "pending_review"
+  },
+  {
+    "document_id": "MN002",
+    "employee_id": "EMP005",
+    "case_id": "JC005",
+    "meeting_date": "2026-12-06",
+    "document_type": "promotion_discussion",
+    "content": "The employee demonstrates strong analytical delivery. For the senior role, development should focus on advanced statistical methods, stakeholder communication and leading analytical workstreams.",
+    "source_owner": "MGR002",
+    "approval_status": "pending_review"
+  },
+  {
+    "document_id": "MN003",
+    "employee_id": "EMP009",
+    "case_id": "JC009",
+    "meeting_date": "2026-12-09",
+    "document_type": "project_kickoff_notes",
+    "content": "The release window is tight. The employee should prioritize Terraform automation and CI/CD improvements. Training activities must be planned around the production release milestone.",
+    "source_owner": "MGR003",
+    "approval_status": "pending_review"
+  }
+]

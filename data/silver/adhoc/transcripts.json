@@ -1,0 +1,44 @@
+﻿[
+    {
+        "document_id": "TR001",
+        "employee_id": "EMP002",
+        "case_id": "JC002",
+        "meeting_date": "2026-12-04",
+        "document_type": "onboarding_discussion_transcript",
+        "content": "The analyst is comfortable with basic SQL and statistics. The team uses Power BI for reporting. The employee should learn the organization's metric definitions and validate source data before sharing dashboards.",
+        "participants": [
+            "EMP002",
+            "MGR002",
+            "LND001"
+        ],
+        "source_owner": "LND001"
+    },
+    {
+        "document_id": "TR002",
+        "employee_id": "EMP006",
+        "case_id": "JC006",
+        "meeting_date": "2026-12-07",
+        "document_type": "promotion_feedback_transcript",
+        "content": "The engineer handles operational incidents well. The senior position requires stronger cloud architecture knowledge, Kubernetes expertise and the ability to mentor other engineers.",
+        "participants": [
+            "EMP006",
+            "MGR003",
+            "SME003"
+        ],
+        "source_owner": "SME003"
+    },
+    {
+        "document_id": "TR003",
+        "employee_id": "EMP008",
+        "case_id": "JC008",
+        "meeting_date": "2026-12-10",
+        "document_type": "project_requirements_transcript",
+        "content": "The project requires experiment tracking, model registration and a repeatable deployment process. The employee already understands machine learning but needs practical experience with the MLOps platform.",
+        "participants": [
+            "EMP008",
+            "MGR002",
+            "SME002"
+        ],
+        "source_owner": "SME002"
+    }
+]

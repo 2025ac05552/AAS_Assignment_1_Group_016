@@ -1,0 +1,93 @@
+﻿
+[
+  {
+    "schedule_id": "SCH001",
+    "employee_id": "EMP001",
+    "case_id": "JC001",
+    "effective_from": "2026-12-01",
+    "working_days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "working_hours_per_day": 8,
+    "available_learning_hours_per_week": 8,
+    "shift": "general"
+  },
+  {
+    "schedule_id": "SCH002",
+    "employee_id": "EMP002",
+    "case_id": "JC002",
+    "effective_from": "2026-12-01",
+    "working_days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "working_hours_per_day": 8,
+    "available_learning_hours_per_week": 7,
+    "shift": "general"
+  },
+  {
+    "schedule_id": "SCH003",
+    "employee_id": "EMP003",
+    "case_id": "JC003",
+    "effective_from": "2026-12-01",
+    "working_days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "working_hours_per_day": 8,
+    "available_learning_hours_per_week": 8,
+    "shift": "general"
+  },
+  {
+    "schedule_id": "SCH004",
+    "employee_id": "EMP004",
+    "case_id": "JC004",
+    "effective_from": "2026-12-05",
+    "working_days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "working_hours_per_day": 8,
+    "available_learning_hours_per_week": 5,
+    "shift": "general"
+  },
+  {
+    "schedule_id": "SCH005",
+    "employee_id": "EMP005",
+    "case_id": "JC005",
+    "effective_from": "2026-12-05",
+    "working_days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "working_hours_per_day": 8,
+    "available_learning_hours_per_week": 6,
+    "shift": "general"
+  },
+  {
+    "schedule_id": "SCH006",
+    "employee_id": "EMP006",
+    "case_id": "JC006",
+    "effective_from": "2026-12-05",
+    "working_days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "working_hours_per_day": 8,
+    "available_learning_hours_per_week": 5,
+    "shift": "general"
+  },
+  {
+    "schedule_id": "SCH007",
+    "employee_id": "EMP007",
+    "case_id": "JC007",
+    "effective_from": "2026-12-08",
+    "working_days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "working_hours_per_day": 8,
+    "available_learning_hours_per_week": 4,
+    "shift": "general"
+  },
+  {
+    "schedule_id": "SCH008",
+    "employee_id": "EMP008",
+    "case_id": "JC008",
+    "effective_from": "2026-12-08",
+    "working_days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "working_hours_per_day": 8,
+    "available_learning_hours_per_week": 5,
+    "shift": "general"
+  },
+  {
+    "schedule_id": "SCH009",
+    "employee_id": "EMP009",
+    "case_id": "JC009",
+    "effective_from": "2026-12-08",
+    "working_days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "working_hours_per_day": 8,
+    "available_learning_hours_per_week": 3,
+    "shift": "general"
+  }
+]

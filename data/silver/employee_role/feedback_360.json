@@ -1,0 +1,44 @@
+﻿[
+    {
+        "feedback_360_id": "FB360001",
+        "employee_id": "EMP004",
+        "reviewer_type": "Peer",
+        "review_period": "2026-H1",
+        "strengths": [
+            "Helpful during code reviews",
+            "Reliable team contributor"
+        ],
+        "development_feedback": [
+            "Can communicate design decisions more clearly"
+        ],
+        "rating": 4.0
+    },
+    {
+        "feedback_360_id": "FB360002",
+        "employee_id": "EMP005",
+        "reviewer_type": "Project Stakeholder",
+        "review_period": "2026-H1",
+        "strengths": [
+            "Produces accurate reports",
+            "Understands business requirements"
+        ],
+        "development_feedback": [
+            "Should communicate analytical limitations more proactively"
+        ],
+        "rating": 4.2
+    },
+    {
+        "feedback_360_id": "FB360003",
+        "employee_id": "EMP006",
+        "reviewer_type": "Peer",
+        "review_period": "2026-H1",
+        "strengths": [
+            "Supports incident resolution",
+            "Shares operational knowledge"
+        ],
+        "development_feedback": [
+            "Could take more ownership of architecture discussions"
+        ],
+        "rating": 3.9
+    }
+]

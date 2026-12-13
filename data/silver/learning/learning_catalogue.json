@@ -1,0 +1,169 @@
+﻿[
+    {
+        "module_id": "LM001",
+        "module_name": "Java and Object-Oriented Programming",
+        "category": "Software Engineering",
+        "skills": [
+            "Java",
+            "OOP"
+        ],
+        "difficulty": "beginner",
+        "duration_hours": 8.0,
+        "prerequisites": [],
+        "delivery_mode": "self_paced"
+    },
+    {
+        "module_id": "LM002",
+        "module_name": "Git and Collaborative Development",
+        "category": "Software Engineering",
+        "skills": [
+            "Git",
+            "Code Review"
+        ],
+        "difficulty": "beginner",
+        "duration_hours": 5.0,
+        "prerequisites": [],
+        "delivery_mode": "self_paced"
+    },
+    {
+        "module_id": "LM003",
+        "module_name": "REST API Development and Testing",
+        "category": "Software Engineering",
+        "skills": [
+            "REST APIs",
+            "Unit Testing"
+        ],
+        "difficulty": "intermediate",
+        "duration_hours": 10.0,
+        "prerequisites": [
+            "LM001"
+        ],
+        "delivery_mode": "instructor_led"
+    },
+    {
+        "module_id": "LM004",
+        "module_name": "Power BI Dashboard Development",
+        "category": "Data Analytics",
+        "skills": [
+            "Power BI",
+            "Data Visualization"
+        ],
+        "difficulty": "beginner",
+        "duration_hours": 8.0,
+        "prerequisites": [],
+        "delivery_mode": "self_paced"
+    },
+    {
+        "module_id": "LM005",
+        "module_name": "Advanced SQL for Analytics",
+        "category": "Data Analytics",
+        "skills": [
+            "SQL"
+        ],
+        "difficulty": "intermediate",
+        "duration_hours": 8.0,
+        "prerequisites": [],
+        "delivery_mode": "instructor_led"
+    },
+    {
+        "module_id": "LM006",
+        "module_name": "Advanced Statistics and Data Storytelling",
+        "category": "Data Analytics",
+        "skills": [
+            "Advanced Statistics",
+            "Data Storytelling"
+        ],
+        "difficulty": "advanced",
+        "duration_hours": 12.0,
+        "prerequisites": [
+            "LM005"
+        ],
+        "delivery_mode": "instructor_led"
+    },
+    {
+        "module_id": "LM007",
+        "module_name": "Linux and Cloud Networking",
+        "category": "Cloud Engineering",
+        "skills": [
+            "Linux",
+            "Networking"
+        ],
+        "difficulty": "intermediate",
+        "duration_hours": 8.0,
+        "prerequisites": [],
+        "delivery_mode": "self_paced"
+    },
+    {
+        "module_id": "LM008",
+        "module_name": "Cloud Infrastructure and Monitoring",
+        "category": "Cloud Engineering",
+        "skills": [
+            "Cloud Fundamentals",
+            "Cloud Monitoring"
+        ],
+        "difficulty": "intermediate",
+        "duration_hours": 10.0,
+        "prerequisites": [
+            "LM007"
+        ],
+        "delivery_mode": "instructor_led"
+    },
+    {
+        "module_id": "LM009",
+        "module_name": "System Design and Technical Leadership",
+        "category": "Career Development",
+        "skills": [
+            "System Design",
+            "Mentoring"
+        ],
+        "difficulty": "advanced",
+        "duration_hours": 12.0,
+        "prerequisites": [
+            "LM003"
+        ],
+        "delivery_mode": "instructor_led"
+    },
+    {
+        "module_id": "LM010",
+        "module_name": "Kubernetes and Helm Fundamentals",
+        "category": "Cloud Native",
+        "skills": [
+            "Kubernetes",
+            "Helm"
+        ],
+        "difficulty": "intermediate",
+        "duration_hours": 12.0,
+        "prerequisites": [
+            "LM007"
+        ],
+        "delivery_mode": "hands_on"
+    },
+    {
+        "module_id": "LM011",
+        "module_name": "MLflow and Model Deployment",
+        "category": "MLOps",
+        "skills": [
+            "MLflow",
+            "Model Deployment"
+        ],
+        "difficulty": "intermediate",
+        "duration_hours": 12.0,
+        "prerequisites": [],
+        "delivery_mode": "hands_on"
+    },
+    {
+        "module_id": "LM012",
+        "module_name": "Terraform and CI/CD Automation",
+        "category": "DevOps",
+        "skills": [
+            "Terraform",
+            "CI/CD"
+        ],
+        "difficulty": "intermediate",
+        "duration_hours": 10.0,
+        "prerequisites": [
+            "LM007"
+        ],
+        "delivery_mode": "hands_on"
+    }
+]

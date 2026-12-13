@@ -1,0 +1,301 @@
+{
+  "manifest_version": "1.0",
+  "created_at": "2026-12-13T14:06:59.617814+00:00",
+  "settings": {
+    "project_name": "AAS Assignment I",
+    "as_of_date": "2026-12-12",
+    "feature_version": "1.1",
+    "plan_version": "1.0",
+    "schedule_version": "1.0",
+    "max_schedule_weeks": 26,
+    "operational_database": "data/operational_store/aas_operational.db",
+    "document_database": "data/vector_store/document_store.sqlite"
+  },
+  "artifacts": [
+    {
+      "path": "config\\settings.json",
+      "sha256": "7ab0b257e3d0c295157806f2a24a2ffd164139946e68e9d6dcc5e9f62d694095",
+      "version": "1.0"
+    },
+    {
+      "path": "features\\feature_definitions.py",
+      "sha256": "c7a408fb5f6ff68be70501363bcc0cf380a28496ded5e1e0365c1772c4b6a060",
+      "version": "1.1"
+    },
+    {
+      "path": "features\\feature_rules.json",
+      "sha256": "3570a8c25cc2884426182a860d4222da176e65033d35174a6d8403d7e12ed87d",
+      "version": "1.1"
+    },
+    {
+      "path": "features\\feature_engineering.py",
+      "sha256": "2dd5d87819fbe0a1426ccbc59d0870bcc4a2ec214bfb1c6657187e6a01e9644f",
+      "version": "1.1"
+    },
+    {
+      "path": "planning\\plan_generator.py",
+      "sha256": "67cf899c0820b0c3d1dff90e770a3b5967daa534f87689f0ec3ac8aa937fc345",
+      "version": "1.0"
+    },
+    {
+      "path": "planning\\evaluation_workflow.py",
+      "sha256": "494f7d0e5606efc24349954307bedbbf5251d24162b1af76b385f20928eb9da1",
+      "version": "1.0"
+    },
+    {
+      "path": "scheduling\\schedule_generator.py",
+      "sha256": "500785b457f41430b76a14cdd4367f64bac6fcf0649252062a06b17f848185f6",
+      "version": "1.0"
+    },
+    {
+      "path": "scheduling\\schedule_history.json",
+      "sha256": "6880da8cfc20fc8e775ce9c2d121542de00ec1aa0684abce8788af16ab4db5f4",
+      "version": "1.0"
+    },
+    {
+      "path": "scheduling\\input_state.json",
+      "sha256": "981088f9fc19e7fefb1a7ac3f66f42c9b5f5823ac8aa88a89105939d558b4b87",
+      "version": "1.0"
+    },
+    {
+      "path": "monitoring\\quality_monitor.py",
+      "sha256": "b6c039fe88df92db5628fdb6d29fe532fc06daf75134178b6c644bfe4fa6770e",
+      "version": "1.0"
+    },
+    {
+      "path": "monitoring\\drift_baseline.json",
+      "sha256": "d5216d051e310bc83c53d60d315e5284b4722e8a11922594ccdf92974a0d5b8c",
+      "version": "1.0"
+    },
+    {
+      "path": "monitoring\\drift_report.json",
+      "sha256": "e18c28cec379176a8daeb56d38f0a6cf1c65d7771032f55290f316930e940231",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\silver\\adhoc\\knowledge_transfer.json",
+      "sha256": "e9b00a5773f37b187a85fcf497e9559a6fa6f6c1bf65d8da7ae2a9d18327e6bc",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\silver\\adhoc\\meeting_notes.json",
+      "sha256": "2fbde5d90202b50effe7941a1ca482d38e89582df3857201b1cf0cdb848c77c1",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\silver\\adhoc\\transcripts.json",
+      "sha256": "3cd3ccecfb9e996026fddec9fc75840bd5d8236d844f35cf6a9ad195d46627c3",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\silver\\employee_role\\appraisals.json",
+      "sha256": "3b06272fc3b36930fda98b18006a1129e4636aabbb7025980f59b474bf98ee3c",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\silver\\employee_role\\competency_matrices.json",
+      "sha256": "3c93aad337423709b1fa8944fd2e4de27f15c079127d6d34360bfc6ab2ad4757",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\silver\\employee_role\\employees.json",
+      "sha256": "8a5b16de7bc8a80069c8d4fbf85fee2e041666d858cd37e1cf88082b0206144e",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\silver\\employee_role\\feedback_360.json",
+      "sha256": "92df52dd45a95814f872caf25a694d854ccbf42e1e05c6f0b7707fdedea73431",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\silver\\employee_role\\interview_feedback.json",
+      "sha256": "1b7a6afb58ce9d1ab0dd41e566d637dbc98647399002c198af5943c6f362a794",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\silver\\employee_role\\job_descriptions.json",
+      "sha256": "d212bd0fa841d2197f90fe1b6e9a1da2a4ceee04712644fad29774ff910136cb",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\silver\\employee_role\\journey_cases.json",
+      "sha256": "bef7e03d20cf17dfcefd83bfe6941c279b8052109e0264b05a70a4043caa2ca1",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\silver\\employee_role\\resumes.json",
+      "sha256": "acb0e8185eede41d6688fb4fd1273a2d956d3f9dbee337fc33a1c8884fd33534",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\silver\\employee_role\\unsaid_expectations.json",
+      "sha256": "bd8486c30d751ca4004e73348bb399a684d26f085e6b105a1d952be09d6022a2",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\silver\\learning\\evaluation_rubrics.json",
+      "sha256": "74843fdaba958685b6ab6c26882692039078705e5b995c2fad86b6d4dd8967a0",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\silver\\learning\\learning_catalogue.json",
+      "sha256": "df9d49db12cdbd9d44c0498e32678b75c19bbbab52e37678f726470d73b4a313",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\silver\\projects\\poc_briefs.json",
+      "sha256": "586d8de7a26182dad388aa1d3c73ed76ebc2e0398a01c1551a03a8f574202ced",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\silver\\projects\\project_delivery.json",
+      "sha256": "844c2c74e14f958656583d0587d00708c48d11cda0f1dd12c2f62d9961fdacda",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\silver\\projects\\work_stack_requirements.json",
+      "sha256": "7bdcd2fceb32374a7f1c659a9276a7bb465a39885fd3590e8f23131a1068fb97",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\silver\\workforce\\employee_schedules.json",
+      "sha256": "8363b498d3b780f9f1ae1ad72b8bf4bc4a39f318fb28453a0f94e133ef4ee649",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\silver\\workforce\\leave_records.json",
+      "sha256": "c9662de891cf2dcea608f09e4f02fa95c57afd3b68c67b00cb27b3a4e7233202",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\silver\\workforce\\workload_events.json",
+      "sha256": "e221ad2ff20acffbf044fd00744ace8313dd2793e12046c48b90710839d41b57",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\operational_store\\learning_plans.json",
+      "sha256": "e8d972ba540699f6d64a483522d68a87225ed213c659ff913d9d152ecea9ac9e",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\operational_store\\evaluation_queue.json",
+      "sha256": "c207d14d7fb565d654568499a7ae9eb28bf9b828895205151eda15db48819171",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\operational_store\\training_schedule.json",
+      "sha256": "988e8fa6269cd13055868c9e0dcc20c339b7dc3716bd54b0014c1663f5fceea2",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\operational_store\\training_schedule_summary.json",
+      "sha256": "bd29ac18009fb6121a81b9563d67b5a30dc5a67d5f319f958e79ff7a2d73474d",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\operational_store\\schedule_timeline_diff.json",
+      "sha256": "ed5db39ca031a70922b63e1cd85d3f35399cd1c54680fdfbe0b014b97ba617d3",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\operational_store\\schedule_versions\\SCHED-20261212T114410090060Z\\input_fingerprints.json",
+      "sha256": "953ce18bd777cfd9554f224ad907c5f3ea7438922920c572a9f24fe6b869d0f9",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\operational_store\\schedule_versions\\SCHED-20261212T114410090060Z\\schedule_timeline_diff.json",
+      "sha256": "fb18679d02c89b5e47ba5ec6ba1f2a3f9bb915d5e08eaa1415fe3014b9be97f6",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\operational_store\\schedule_versions\\SCHED-20261212T114410090060Z\\training_schedule.json",
+      "sha256": "988e8fa6269cd13055868c9e0dcc20c339b7dc3716bd54b0014c1663f5fceea2",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\operational_store\\schedule_versions\\SCHED-20261212T114410090060Z\\training_schedule_baseline.json",
+      "sha256": "edfefb545549b8b5b5d0af8343b01411e5e3aaa1658168584843f1e117cb2e14",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\operational_store\\schedule_versions\\SCHED-20261212T114410090060Z\\training_schedule_summary.json",
+      "sha256": "bd29ac18009fb6121a81b9563d67b5a30dc5a67d5f319f958e79ff7a2d73474d",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\operational_store\\schedule_versions\\SCHED-20261212T115216494887Z\\input_fingerprints.json",
+      "sha256": "01649121d665ba363157f7f9ed9287f35d6563e05414d626c0a579ead800051d",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\operational_store\\schedule_versions\\SCHED-20261212T115216494887Z\\schedule_timeline_diff.json",
+      "sha256": "c560559b2cb1826eae1b104134c31f74906763f094725945c77988144efd6a83",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\operational_store\\schedule_versions\\SCHED-20261212T115216494887Z\\training_schedule.json",
+      "sha256": "988e8fa6269cd13055868c9e0dcc20c339b7dc3716bd54b0014c1663f5fceea2",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\operational_store\\schedule_versions\\SCHED-20261212T115216494887Z\\training_schedule_baseline.json",
+      "sha256": "edfefb545549b8b5b5d0af8343b01411e5e3aaa1658168584843f1e117cb2e14",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\operational_store\\schedule_versions\\SCHED-20261212T115216494887Z\\training_schedule_summary.json",
+      "sha256": "bd29ac18009fb6121a81b9563d67b5a30dc5a67d5f319f958e79ff7a2d73474d",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\operational_store\\schedule_versions\\SCHED-20261213T120445056537Z\\input_fingerprints.json",
+      "sha256": "981088f9fc19e7fefb1a7ac3f66f42c9b5f5823ac8aa88a89105939d558b4b87",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\operational_store\\schedule_versions\\SCHED-20261213T120445056537Z\\schedule_timeline_diff.json",
+      "sha256": "d58b7c3460aed48bcaadfb5fdec971e31654a27b4eafdfeedc028655e4b89fc6",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\operational_store\\schedule_versions\\SCHED-20261213T120445056537Z\\training_schedule.json",
+      "sha256": "988e8fa6269cd13055868c9e0dcc20c339b7dc3716bd54b0014c1663f5fceea2",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\operational_store\\schedule_versions\\SCHED-20261213T120445056537Z\\training_schedule_baseline.json",
+      "sha256": "edfefb545549b8b5b5d0af8343b01411e5e3aaa1658168584843f1e117cb2e14",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\operational_store\\schedule_versions\\SCHED-20261213T120445056537Z\\training_schedule_summary.json",
+      "sha256": "bd29ac18009fb6121a81b9563d67b5a30dc5a67d5f319f958e79ff7a2d73474d",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\operational_store\\schedule_versions\\SCHED-20261213T120803176771Z\\input_fingerprints.json",
+      "sha256": "981088f9fc19e7fefb1a7ac3f66f42c9b5f5823ac8aa88a89105939d558b4b87",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\operational_store\\schedule_versions\\SCHED-20261213T120803176771Z\\schedule_timeline_diff.json",
+      "sha256": "ed5db39ca031a70922b63e1cd85d3f35399cd1c54680fdfbe0b014b97ba617d3",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\operational_store\\schedule_versions\\SCHED-20261213T120803176771Z\\training_schedule.json",
+      "sha256": "988e8fa6269cd13055868c9e0dcc20c339b7dc3716bd54b0014c1663f5fceea2",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\operational_store\\schedule_versions\\SCHED-20261213T120803176771Z\\training_schedule_baseline.json",
+      "sha256": "edfefb545549b8b5b5d0af8343b01411e5e3aaa1658168584843f1e117cb2e14",
+      "version": "1.0"
+    },
+    {
+      "path": "data\\operational_store\\schedule_versions\\SCHED-20261213T120803176771Z\\training_schedule_summary.json",
+      "sha256": "bd29ac18009fb6121a81b9563d67b5a30dc5a67d5f319f958e79ff7a2d73474d",
+      "version": "1.0"
+    }
+  ]
+}

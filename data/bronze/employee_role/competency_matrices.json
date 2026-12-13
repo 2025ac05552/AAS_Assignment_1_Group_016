@@ -1,0 +1,121 @@
+﻿
+[
+  {
+    "matrix_id": "CM001",
+    "employee_id": "EMP001",
+    "case_id": "JC001",
+    "competencies": {
+      "Python": {"current_level": 3, "required_level": 3},
+      "Java": {"current_level": 2, "required_level": 3},
+      "SQL": {"current_level": 2, "required_level": 2},
+      "Git": {"current_level": 2, "required_level": 3},
+      "REST APIs": {"current_level": 2, "required_level": 3}
+    },
+    "assessment_source": "Resume and interview feedback"
+  },
+  {
+    "matrix_id": "CM002",
+    "employee_id": "EMP002",
+    "case_id": "JC002",
+    "competencies": {
+      "SQL": {"current_level": 2, "required_level": 3},
+      "Excel": {"current_level": 3, "required_level": 3},
+      "Python": {"current_level": 2, "required_level": 2},
+      "Statistics": {"current_level": 3, "required_level": 3},
+      "Power BI": {"current_level": 1, "required_level": 3}
+    },
+    "assessment_source": "Resume and interview feedback"
+  },
+  {
+    "matrix_id": "CM003",
+    "employee_id": "EMP003",
+    "case_id": "JC003",
+    "competencies": {
+      "Linux": {"current_level": 3, "required_level": 3},
+      "Networking": {"current_level": 2, "required_level": 3},
+      "Cloud Fundamentals": {"current_level": 2, "required_level": 3},
+      "Python": {"current_level": 2, "required_level": 2},
+      "Git": {"current_level": 1, "required_level": 2}
+    },
+    "assessment_source": "Resume and interview feedback"
+  },
+  {
+    "matrix_id": "CM004",
+    "employee_id": "EMP004",
+    "case_id": "JC004",
+    "competencies": {
+      "Python": {"current_level": 4, "required_level": 4},
+      "Java": {"current_level": 4, "required_level": 4},
+      "System Design": {"current_level": 2, "required_level": 4},
+      "Code Review": {"current_level": 3, "required_level": 4},
+      "Mentoring": {"current_level": 2, "required_level": 3},
+      "CI/CD": {"current_level": 3, "required_level": 3}
+    },
+    "assessment_source": "Appraisal and 360 feedback"
+  },
+  {
+    "matrix_id": "CM005",
+    "employee_id": "EMP005",
+    "case_id": "JC005",
+    "competencies": {
+      "SQL": {"current_level": 4, "required_level": 4},
+      "Python": {"current_level": 3, "required_level": 4},
+      "Advanced Statistics": {"current_level": 2, "required_level": 4},
+      "Power BI": {"current_level": 4, "required_level": 4},
+      "Stakeholder Management": {"current_level": 2, "required_level": 4},
+      "Data Storytelling": {"current_level": 3, "required_level": 4}
+    },
+    "assessment_source": "Appraisal and 360 feedback"
+  },
+  {
+    "matrix_id": "CM006",
+    "employee_id": "EMP006",
+    "case_id": "JC006",
+    "competencies": {
+      "Linux": {"current_level": 4, "required_level": 4},
+      "Networking": {"current_level": 4, "required_level": 4},
+      "Kubernetes": {"current_level": 2, "required_level": 4},
+      "Terraform": {"current_level": 3, "required_level": 4},
+      "Cloud Architecture": {"current_level": 2, "required_level": 4},
+      "Incident Management": {"current_level": 4, "required_level": 4}
+    },
+    "assessment_source": "Appraisal and 360 feedback"
+  },
+  {
+    "matrix_id": "CM007",
+    "employee_id": "EMP007",
+    "case_id": "JC007",
+    "competencies": {
+      "Docker": {"current_level": 3, "required_level": 3},
+      "Kubernetes": {"current_level": 1, "required_level": 3},
+      "Microservices": {"current_level": 3, "required_level": 4},
+      "Helm": {"current_level": 1, "required_level": 2}
+    },
+    "assessment_source": "Current project skills and assignment brief"
+  },
+  {
+    "matrix_id": "CM008",
+    "employee_id": "EMP008",
+    "case_id": "JC008",
+    "competencies": {
+      "Python": {"current_level": 4, "required_level": 4},
+      "Machine Learning": {"current_level": 4, "required_level": 4},
+      "MLflow": {"current_level": 1, "required_level": 3},
+      "Model Deployment": {"current_level": 2, "required_level": 3}
+    },
+    "assessment_source": "Current project skills and assignment brief"
+  },
+  {
+    "matrix_id": "CM009",
+    "employee_id": "EMP009",
+    "case_id": "JC009",
+    "competencies": {
+      "Linux": {"current_level": 4, "required_level": 4},
+      "CI/CD": {"current_level": 3, "required_level": 4},
+      "Terraform": {"current_level": 3, "required_level": 4},
+      "Kubernetes": {"current_level": 2, "required_level": 3},
+      "Cloud Monitoring": {"current_level": 3, "required_level": 4}
+    },
+    "assessment_source": "Current project skills and assignment brief"
+  }
+]

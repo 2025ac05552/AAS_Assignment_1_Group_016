@@ -1,0 +1,33 @@
+﻿
+[
+  {
+    "document_id": "KT001",
+    "employee_id": "EMP003",
+    "case_id": "JC003",
+    "document_date": "2026-12-05",
+    "topic": "Cloud infrastructure onboarding",
+    "content": "The team uses Linux-based cloud instances, standard network configurations and centralized monitoring. New engineers should understand access procedures, resource naming conventions and infrastructure change approvals.",
+    "skills_mentioned": ["Linux", "Networking", "Cloud Fundamentals", "Cloud Monitoring"],
+    "source_owner": "MGR003"
+  },
+  {
+    "document_id": "KT002",
+    "employee_id": "EMP004",
+    "case_id": "JC004",
+    "document_date": "2026-12-08",
+    "topic": "Senior engineering responsibilities",
+    "content": "Senior engineers are expected to review designs, guide implementation decisions, mentor junior engineers and take ownership of technical delivery. System design is an important development area for this employee.",
+    "skills_mentioned": ["System Design", "Code Review", "Mentoring", "Technical Leadership"],
+    "source_owner": "MGR001"
+  },
+  {
+    "document_id": "KT003",
+    "employee_id": "EMP007",
+    "case_id": "JC007",
+    "document_date": "2026-12-11",
+    "topic": "Kubernetes platform knowledge transfer",
+    "content": "The project uses Kubernetes deployments and Helm charts. The engineer should understand service configuration, deployment manifests, container orchestration and the team's release process.",
+    "skills_mentioned": ["Kubernetes", "Helm", "Microservices", "Docker"],
+    "source_owner": "SME001"
+  }
+]

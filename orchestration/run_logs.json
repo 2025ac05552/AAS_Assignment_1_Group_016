@@ -1,0 +1,986 @@
+[
+  {
+    "run_id": "RUN-20261212T112519Z",
+    "started_at": "2026-12-12T11:25:19.317457+00:00",
+    "stages": [
+      {
+        "stage": "feature_engineering",
+        "script": "features/feature_engineering.py",
+        "return_code": 1,
+        "stdout": "",
+        "stderr": "Traceback (most recent call last):\n  File \"C:\\development\\AAS_assignment_1\\features\\feature_engineering.py\", line 3, in <module>\n    import duckdb\nModuleNotFoundError: No module named 'duckdb'\n",
+        "status": "failed"
+      }
+    ],
+    "status": "failed",
+    "finished_at": "2026-12-12T11:25:19.782894+00:00"
+  },
+  {
+    "run_id": "RUN-20261212T112717Z",
+    "started_at": "2026-12-12T11:27:17.618651+00:00",
+    "stages": [
+      {
+        "stage": "feature_engineering",
+        "script": "features/feature_engineering.py",
+        "return_code": 0,
+        "stdout": "\nFEATURE ENGINEERING\n------------------------------------------------------------\n\nFEATURE ENGINEERING SUMMARY\n------------------------------------------------------------\nEmployee journey records: 9\nFeature columns: 32\n\nRECORDS BY JOURNEY\njourney_type\nonboarding    3\npromotion     3\nwork_stack    3\n\nFEATURE STORE VERIFICATION\nemployee_id journey_type  resume_role_fit_pct  appraisal_average_rating  weekly_available_hours\n     EMP001   onboarding                 60.0                       NaN                     8.0\n     EMP002   onboarding                100.0                       NaN                     7.0\n     EMP003   onboarding                 60.0                       NaN                     8.0\n     EMP004    promotion                  NaN                      3.83                     5.0\n     EMP005    promotion                  NaN                      3.88                     6.0\n     EMP006    promotion                  NaN                      3.85                     5.0\n     EMP007   work_stack                  NaN                       NaN                     4.0\n     EMP008   work_stack                  NaN                       NaN                     5.0\n     EMP009   work_stack                  NaN                       NaN                     3.0\n\nFEATURE TABLE CREATED: offline_employee_features\n\nFEATURE ENGINEERING: SUCCESS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "feature_registry",
+        "script": "features/feature_store.py",
+        "return_code": 0,
+        "stdout": "FEATURE STORE STATUS: SUCCESS\nRegistered features: 11\nMapped features: 11\nOffline feature columns: 32\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "feature_quality",
+        "script": "features/feature_quality_checks.py",
+        "return_code": 0,
+        "stdout": "\nFEATURE QUALITY, LEAKAGE AND FAIRNESS CHECKS\nPASS: required_fields\nPASS: no_known_future_outcome_columns\nPASS: all_features_mapped\nPASS: mapped_columns_exist\nPASS: valid_as_of_dates\nPASS: no_direct_pii_columns\nPASS: job_description_point_in_time_valid\nPASS: capacity_not_used_as_competency\nPASS: pending_expectations_not_authoritative\n\nOVERALL STATUS: SUCCESS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "learning_plans",
+        "script": "planning/plan_generator.py",
+        "return_code": 0,
+        "stdout": "LEARNING PLANS GENERATED: 9\nModules assigned: 23\nUnmapped skill instances: 9\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "evaluation_queue",
+        "script": "planning/evaluation_workflow.py",
+        "return_code": 0,
+        "stdout": "EVALUATION TEMPLATES CREATED: 23\nAll evaluations require a human reviewer; no scores or approvals were fabricated.\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "dynamic_scheduling",
+        "script": "scheduling/schedule_generator.py",
+        "return_code": 0,
+        "stdout": "SCHEDULE ROWS: 46\nSCHEDULE SUMMARIES: 9\nDISRUPTION-RELATED WEEKLY CHANGES: 10\nINPUT CHANGES DETECTED: 4\nSCHEDULE STATUS: SUCCESS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "online_feature_serving",
+        "script": "features/feature_serving.py",
+        "return_code": 0,
+        "stdout": "ONLINE FEATURE ROWS: 9\nOFFLINE/ONLINE ROW COUNT PARITY: PASS\nOFFLINE/ONLINE KEY PARITY: PASS\nOFFLINE/ONLINE FEATURE HASH PARITY: PASS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "document_index",
+        "script": "ingestion/document_ingestion.py",
+        "return_code": 0,
+        "stdout": "DOCUMENTS INDEXED: 21\nSTORE: C:\\development\\AAS_assignment_1\\data\\vector_store\\document_store.sqlite\nRepresentation: deterministic hashed term vectors; no external embedding service required.\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "monitoring",
+        "script": "monitoring/quality_monitor.py",
+        "return_code": 0,
+        "stdout": "FEATURE QUALITY MONITORING\nPASS: feature_rows_present\nPASS: no_null_employee_ids\nPASS: capacity_nonnegative\nPASS: journey_values_valid\nDRIFT MONITOR STATUS: BASELINE_INITIALIZED\nDRIFT ALERT FEATURES: []\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "governance_versioning",
+        "script": "governance/versioning.py",
+        "return_code": 0,
+        "stdout": "VERSIONED ARTIFACTS: 37\n",
+        "stderr": "",
+        "status": "success"
+      }
+    ],
+    "status": "success",
+    "finished_at": "2026-12-12T11:27:37.431530+00:00"
+  },
+  {
+    "run_id": "RUN-20261212T114359Z",
+    "started_at": "2026-12-12T11:43:59.736521+00:00",
+    "stages": [
+      {
+        "stage": "feature_engineering",
+        "script": "features/feature_engineering.py",
+        "return_code": 0,
+        "stdout": "\nFEATURE ENGINEERING\n------------------------------------------------------------\n\nFEATURE ENGINEERING SUMMARY\n------------------------------------------------------------\nEmployee journey records: 9\nFeature columns: 32\n\nRECORDS BY JOURNEY\njourney_type\nonboarding    3\npromotion     3\nwork_stack    3\n\nFEATURE STORE VERIFICATION\nemployee_id journey_type  resume_role_fit_pct  appraisal_average_rating  weekly_available_hours\n     EMP001   onboarding                 60.0                       NaN                     8.0\n     EMP002   onboarding                100.0                       NaN                     7.0\n     EMP003   onboarding                 60.0                       NaN                     8.0\n     EMP004    promotion                  NaN                      3.83                     5.0\n     EMP005    promotion                  NaN                      3.88                     6.0\n     EMP006    promotion                  NaN                      3.85                     5.0\n     EMP007   work_stack                  NaN                       NaN                     4.0\n     EMP008   work_stack                  NaN                       NaN                     5.0\n     EMP009   work_stack                  NaN                       NaN                     3.0\n\nFEATURE TABLE CREATED: offline_employee_features\n\nFEATURE ENGINEERING: SUCCESS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "feature_registry",
+        "script": "features/feature_store.py",
+        "return_code": 0,
+        "stdout": "FEATURE STORE STATUS: SUCCESS\nRegistered features: 11\nMapped features: 11\nOffline feature columns: 32\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "feature_quality",
+        "script": "features/feature_quality_checks.py",
+        "return_code": 0,
+        "stdout": "\nFEATURE QUALITY, LEAKAGE AND FAIRNESS CHECKS\nPASS: required_fields\nPASS: no_known_future_outcome_columns\nPASS: all_features_mapped\nPASS: mapped_columns_exist\nPASS: valid_as_of_dates\nPASS: no_direct_pii_columns\nPASS: job_description_point_in_time_valid\nPASS: capacity_not_used_as_competency\nPASS: pending_expectations_not_authoritative\n\nOVERALL STATUS: SUCCESS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "learning_plans",
+        "script": "planning/plan_generator.py",
+        "return_code": 0,
+        "stdout": "LEARNING PLANS GENERATED: 9\nModules assigned: 23\nUnmapped skill instances: 9\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "evaluation_queue",
+        "script": "planning/evaluation_workflow.py",
+        "return_code": 0,
+        "stdout": "EVALUATION TEMPLATES CREATED: 23\nAll evaluations require a human reviewer; no scores or approvals were fabricated.\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "dynamic_scheduling",
+        "script": "scheduling/schedule_generator.py",
+        "return_code": 0,
+        "stdout": "SCHEDULE VERSION: SCHED-20261212T114410090060Z\nSNAPSHOT DIRECTORY: data\\operational_store\\schedule_versions\\SCHED-20261212T114410090060Z\nSCHEDULE ROWS: 46\nSCHEDULE SUMMARIES: 9\nDISRUPTION-RELATED WEEKLY CHANGES: 10\nINPUT CHANGES DETECTED: 1\nSCHEDULE STATUS: SUCCESS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "online_feature_serving",
+        "script": "features/feature_serving.py",
+        "return_code": 0,
+        "stdout": "ONLINE FEATURE ROWS: 9\nOFFLINE/ONLINE ROW COUNT PARITY: PASS\nOFFLINE/ONLINE KEY PARITY: PASS\nOFFLINE/ONLINE FEATURE HASH PARITY: PASS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "document_index",
+        "script": "ingestion/document_ingestion.py",
+        "return_code": 0,
+        "stdout": "DOCUMENTS INDEXED: 21\nSTORE: C:\\development\\AAS_assignment_1\\data\\vector_store\\document_store.sqlite\nRepresentation: deterministic hashed term vectors; no external embedding service required.\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "monitoring",
+        "script": "monitoring/quality_monitor.py",
+        "return_code": 0,
+        "stdout": "FEATURE QUALITY MONITORING\nPASS: feature_rows_present\nPASS: no_null_employee_ids\nPASS: capacity_nonnegative\nPASS: journey_values_valid\nDRIFT MONITOR STATUS: WITHIN_THRESHOLD\nDRIFT ALERT FEATURES: []\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "governance_versioning",
+        "script": "governance/versioning.py",
+        "return_code": 0,
+        "stdout": "VERSIONED ARTIFACTS: 42\n",
+        "stderr": "",
+        "status": "success"
+      }
+    ],
+    "status": "success",
+    "finished_at": "2026-12-12T11:44:15.509828+00:00"
+  },
+  {
+    "run_id": "RUN-20261212T115208Z",
+    "started_at": "2026-12-12T11:52:08.881456+00:00",
+    "stages": [
+      {
+        "stage": "feature_engineering",
+        "script": "features/feature_engineering.py",
+        "return_code": 0,
+        "stdout": "\nFEATURE ENGINEERING\n------------------------------------------------------------\n\nFEATURE ENGINEERING SUMMARY\n------------------------------------------------------------\nEmployee journey records: 9\nFeature columns: 32\n\nRECORDS BY JOURNEY\njourney_type\nonboarding    3\npromotion     3\nwork_stack    3\n\nFEATURE STORE VERIFICATION\nemployee_id journey_type  resume_role_fit_pct  appraisal_average_rating  weekly_available_hours\n     EMP001   onboarding                 60.0                       NaN                     8.0\n     EMP002   onboarding                100.0                       NaN                     7.0\n     EMP003   onboarding                 60.0                       NaN                     8.0\n     EMP004    promotion                  NaN                      3.83                     5.0\n     EMP005    promotion                  NaN                      3.88                     6.0\n     EMP006    promotion                  NaN                      3.85                     5.0\n     EMP007   work_stack                  NaN                       NaN                     4.0\n     EMP008   work_stack                  NaN                       NaN                     5.0\n     EMP009   work_stack                  NaN                       NaN                     3.0\n\nFEATURE TABLE CREATED: offline_employee_features\n\nFEATURE ENGINEERING: SUCCESS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "feature_registry",
+        "script": "features/feature_store.py",
+        "return_code": 0,
+        "stdout": "FEATURE STORE STATUS: SUCCESS\nRegistered features: 11\nMapped features: 11\nOffline feature columns: 32\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "feature_quality",
+        "script": "features/feature_quality_checks.py",
+        "return_code": 0,
+        "stdout": "\nFEATURE QUALITY, LEAKAGE AND FAIRNESS CHECKS\nPASS: required_fields\nPASS: no_known_future_outcome_columns\nPASS: all_features_mapped\nPASS: mapped_columns_exist\nPASS: valid_as_of_dates\nPASS: no_direct_pii_columns\nPASS: job_description_point_in_time_valid\nPASS: capacity_not_used_as_competency\nPASS: pending_expectations_not_authoritative\n\nOVERALL STATUS: SUCCESS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "learning_plans",
+        "script": "planning/plan_generator.py",
+        "return_code": 0,
+        "stdout": "LEARNING PLANS GENERATED: 9\nModules assigned: 23\nUnmapped skill instances: 9\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "evaluation_queue",
+        "script": "planning/evaluation_workflow.py",
+        "return_code": 0,
+        "stdout": "EVALUATION TEMPLATES CREATED: 23\nAll evaluations require a human reviewer; no scores or approvals were fabricated.\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "dynamic_scheduling",
+        "script": "scheduling/schedule_generator.py",
+        "return_code": 0,
+        "stdout": "SCHEDULE VERSION: SCHED-20261212T115216494887Z\nSNAPSHOT DIRECTORY: data\\operational_store\\schedule_versions\\SCHED-20261212T115216494887Z\nSCHEDULE ROWS: 46\nSCHEDULE SUMMARIES: 9\nDISRUPTION-RELATED WEEKLY CHANGES: 10\nINPUT CHANGES DETECTED: 1\nSCHEDULE STATUS: SUCCESS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "online_feature_serving",
+        "script": "features/feature_serving.py",
+        "return_code": 0,
+        "stdout": "ONLINE FEATURE ROWS: 9\nOFFLINE/ONLINE ROW COUNT PARITY: PASS\nOFFLINE/ONLINE KEY PARITY: PASS\nOFFLINE/ONLINE FEATURE HASH PARITY: PASS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "document_index",
+        "script": "ingestion/document_ingestion.py",
+        "return_code": 0,
+        "stdout": "DOCUMENTS INDEXED: 21\nSTORE: C:\\development\\AAS_assignment_1\\data\\vector_store\\document_store.sqlite\nRepresentation: deterministic hashed term vectors; no external embedding service required.\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "monitoring",
+        "script": "monitoring/quality_monitor.py",
+        "return_code": 0,
+        "stdout": "FEATURE QUALITY MONITORING\nPASS: feature_rows_present\nPASS: no_null_employee_ids\nPASS: capacity_nonnegative\nPASS: journey_values_valid\nDRIFT MONITOR STATUS: WITHIN_THRESHOLD\nDRIFT ALERT FEATURES: []\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "governance_versioning",
+        "script": "governance/versioning.py",
+        "return_code": 0,
+        "stdout": "VERSIONED ARTIFACTS: 47\n",
+        "stderr": "",
+        "status": "success"
+      }
+    ],
+    "status": "success",
+    "finished_at": "2026-12-12T11:52:21.095007+00:00"
+  },
+  {
+    "run_id": "RUN-20261213T120435Z",
+    "started_at": "2026-12-13T12:04:35.771007+00:00",
+    "stages": [
+      {
+        "stage": "feature_engineering",
+        "script": "features/feature_engineering.py",
+        "return_code": 0,
+        "stdout": "\nFEATURE ENGINEERING\n------------------------------------------------------------\n\nFEATURE ENGINEERING SUMMARY\n------------------------------------------------------------\nEmployee journey records: 9\nFeature columns: 32\n\nRECORDS BY JOURNEY\njourney_type\nonboarding    3\npromotion     3\nwork_stack    3\n\nFEATURE STORE VERIFICATION\nemployee_id journey_type  resume_role_fit_pct  appraisal_average_rating  weekly_available_hours\n     EMP001   onboarding                 60.0                       NaN                     8.0\n     EMP002   onboarding                100.0                       NaN                     7.0\n     EMP003   onboarding                 60.0                       NaN                     8.0\n     EMP004    promotion                  NaN                      3.83                     5.0\n     EMP005    promotion                  NaN                      3.88                     6.0\n     EMP006    promotion                  NaN                      3.85                     5.0\n     EMP007   work_stack                  NaN                       NaN                     4.0\n     EMP008   work_stack                  NaN                       NaN                     5.0\n     EMP009   work_stack                  NaN                       NaN                     3.0\n\nFEATURE TABLE CREATED: offline_employee_features\n\nFEATURE ENGINEERING: SUCCESS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "feature_registry",
+        "script": "features/feature_store.py",
+        "return_code": 0,
+        "stdout": "FEATURE STORE STATUS: SUCCESS\nRegistered features: 11\nMapped features: 11\nOffline feature columns: 32\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "feature_quality",
+        "script": "features/feature_quality_checks.py",
+        "return_code": 0,
+        "stdout": "\nFEATURE QUALITY, LEAKAGE AND FAIRNESS CHECKS\nPASS: required_fields\nPASS: no_known_future_outcome_columns\nPASS: all_features_mapped\nPASS: mapped_columns_exist\nPASS: valid_as_of_dates\nPASS: no_direct_pii_columns\nPASS: job_description_point_in_time_valid\nPASS: capacity_not_used_as_competency\nPASS: pending_expectations_not_authoritative\n\nOVERALL STATUS: SUCCESS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "learning_plans",
+        "script": "planning/plan_generator.py",
+        "return_code": 0,
+        "stdout": "LEARNING PLANS GENERATED: 9\nModules assigned: 23\nUnmapped skill instances: 9\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "evaluation_queue",
+        "script": "planning/evaluation_workflow.py",
+        "return_code": 0,
+        "stdout": "EVALUATION TEMPLATES CREATED: 23\nAll evaluations require a human reviewer; no scores or approvals were fabricated.\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "dynamic_scheduling",
+        "script": "scheduling/schedule_generator.py",
+        "return_code": 0,
+        "stdout": "SCHEDULE VERSION: SCHED-20261213T120445056537Z\nSNAPSHOT DIRECTORY: data\\operational_store\\schedule_versions\\SCHED-20261213T120445056537Z\nSCHEDULE ROWS: 46\nSCHEDULE SUMMARIES: 9\nDISRUPTION-RELATED WEEKLY CHANGES: 10\nINPUT CHANGES DETECTED: 1\nSCHEDULE STATUS: SUCCESS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "online_feature_serving",
+        "script": "features/feature_serving.py",
+        "return_code": 0,
+        "stdout": "ONLINE FEATURE ROWS: 9\nOFFLINE/ONLINE ROW COUNT PARITY: PASS\nOFFLINE/ONLINE KEY PARITY: PASS\nOFFLINE/ONLINE FEATURE HASH PARITY: PASS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "document_index",
+        "script": "ingestion/document_ingestion.py",
+        "return_code": 0,
+        "stdout": "DOCUMENTS INDEXED: 21\nSTORE: C:\\development\\AAS_assignment_1\\data\\vector_store\\document_store.sqlite\nRepresentation: deterministic hashed term vectors; no external embedding service required.\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "monitoring",
+        "script": "monitoring/quality_monitor.py",
+        "return_code": 0,
+        "stdout": "FEATURE QUALITY MONITORING\nPASS: feature_rows_present\nPASS: no_null_employee_ids\nPASS: capacity_nonnegative\nPASS: journey_values_valid\nDRIFT MONITOR STATUS: WITHIN_THRESHOLD\nDRIFT ALERT FEATURES: []\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "governance_versioning",
+        "script": "governance/versioning.py",
+        "return_code": 0,
+        "stdout": "VERSIONED ARTIFACTS: 52\n",
+        "stderr": "",
+        "status": "success"
+      }
+    ],
+    "status": "success",
+    "finished_at": "2026-12-13T12:04:51.456007+00:00"
+  },
+  {
+    "run_id": "RUN-20261213T120751Z",
+    "started_at": "2026-12-13T12:07:51.068387+00:00",
+    "stages": [
+      {
+        "stage": "feature_engineering",
+        "script": "features/feature_engineering.py",
+        "return_code": 0,
+        "stdout": "\nFEATURE ENGINEERING\n------------------------------------------------------------\n\nFEATURE ENGINEERING SUMMARY\n------------------------------------------------------------\nEmployee journey records: 9\nFeature columns: 32\n\nRECORDS BY JOURNEY\njourney_type\nonboarding    3\npromotion     3\nwork_stack    3\n\nFEATURE STORE VERIFICATION\nemployee_id journey_type  resume_role_fit_pct  appraisal_average_rating  weekly_available_hours\n     EMP001   onboarding                 60.0                       NaN                     8.0\n     EMP002   onboarding                100.0                       NaN                     7.0\n     EMP003   onboarding                 60.0                       NaN                     8.0\n     EMP004    promotion                  NaN                      3.83                     5.0\n     EMP005    promotion                  NaN                      3.88                     6.0\n     EMP006    promotion                  NaN                      3.85                     5.0\n     EMP007   work_stack                  NaN                       NaN                     4.0\n     EMP008   work_stack                  NaN                       NaN                     5.0\n     EMP009   work_stack                  NaN                       NaN                     3.0\n\nFEATURE TABLE CREATED: offline_employee_features\n\nFEATURE ENGINEERING: SUCCESS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "feature_registry",
+        "script": "features/feature_store.py",
+        "return_code": 0,
+        "stdout": "FEATURE STORE STATUS: SUCCESS\nRegistered features: 11\nMapped features: 11\nOffline feature columns: 32\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "feature_quality",
+        "script": "features/feature_quality_checks.py",
+        "return_code": 0,
+        "stdout": "\nFEATURE QUALITY, LEAKAGE AND FAIRNESS CHECKS\nPASS: required_fields\nPASS: no_known_future_outcome_columns\nPASS: all_features_mapped\nPASS: mapped_columns_exist\nPASS: valid_as_of_dates\nPASS: no_direct_pii_columns\nPASS: job_description_point_in_time_valid\nPASS: capacity_not_used_as_competency\nPASS: pending_expectations_not_authoritative\n\nOVERALL STATUS: SUCCESS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "learning_plans",
+        "script": "planning/plan_generator.py",
+        "return_code": 0,
+        "stdout": "LEARNING PLANS GENERATED: 9\nModules assigned: 23\nUnmapped skill instances: 9\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "evaluation_queue",
+        "script": "planning/evaluation_workflow.py",
+        "return_code": 0,
+        "stdout": "EVALUATION TEMPLATES CREATED: 23\nAll evaluations require a human reviewer; no scores or approvals were fabricated.\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "dynamic_scheduling",
+        "script": "scheduling/schedule_generator.py",
+        "return_code": 0,
+        "stdout": "SCHEDULE VERSION: SCHED-20261213T120803176771Z\nSNAPSHOT DIRECTORY: data\\operational_store\\schedule_versions\\SCHED-20261213T120803176771Z\nSCHEDULE ROWS: 46\nSCHEDULE SUMMARIES: 9\nDISRUPTION-RELATED WEEKLY CHANGES: 10\nINPUT CHANGES DETECTED: 0\nSCHEDULE STATUS: SUCCESS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "online_feature_serving",
+        "script": "features/feature_serving.py",
+        "return_code": 0,
+        "stdout": "ONLINE FEATURE ROWS: 9\nOFFLINE/ONLINE ROW COUNT PARITY: PASS\nOFFLINE/ONLINE KEY PARITY: PASS\nOFFLINE/ONLINE FEATURE HASH PARITY: PASS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "document_index",
+        "script": "ingestion/document_ingestion.py",
+        "return_code": 0,
+        "stdout": "DOCUMENTS INDEXED: 21\nSTORE: C:\\development\\AAS_assignment_1\\data\\vector_store\\document_store.sqlite\nRepresentation: deterministic hashed term vectors; no external embedding service required.\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "monitoring",
+        "script": "monitoring/quality_monitor.py",
+        "return_code": 0,
+        "stdout": "FEATURE QUALITY MONITORING\nPASS: feature_rows_present\nPASS: no_null_employee_ids\nPASS: capacity_nonnegative\nPASS: journey_values_valid\nDRIFT MONITOR STATUS: WITHIN_THRESHOLD\nDRIFT ALERT FEATURES: []\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "governance_versioning",
+        "script": "governance/versioning.py",
+        "return_code": 0,
+        "stdout": "VERSIONED ARTIFACTS: 57\n",
+        "stderr": "",
+        "status": "success"
+      }
+    ],
+    "status": "success",
+    "finished_at": "2026-12-13T12:08:08.569029+00:00"
+  },
+  {
+    "run_id": "RUN-20261213T121554Z",
+    "started_at": "2026-12-13T12:15:54.074493+00:00",
+    "stages": [
+      {
+        "stage": "feature_engineering",
+        "script": "features/feature_engineering.py",
+        "return_code": 0,
+        "stdout": "\nFEATURE ENGINEERING\n------------------------------------------------------------\n\nFEATURE ENGINEERING SUMMARY\n------------------------------------------------------------\nEmployee journey records: 9\nFeature columns: 32\n\nRECORDS BY JOURNEY\njourney_type\nonboarding    3\npromotion     3\nwork_stack    3\n\nFEATURE STORE VERIFICATION\nemployee_id journey_type  resume_role_fit_pct  appraisal_average_rating  weekly_available_hours\n     EMP001   onboarding                 60.0                       NaN                     8.0\n     EMP002   onboarding                100.0                       NaN                     7.0\n     EMP003   onboarding                 60.0                       NaN                     8.0\n     EMP004    promotion                  NaN                      3.83                     5.0\n     EMP005    promotion                  NaN                      3.88                     6.0\n     EMP006    promotion                  NaN                      3.85                     5.0\n     EMP007   work_stack                  NaN                       NaN                     4.0\n     EMP008   work_stack                  NaN                       NaN                     5.0\n     EMP009   work_stack                  NaN                       NaN                     3.0\n\nFEATURE TABLE CREATED: offline_employee_features\n\nFEATURE ENGINEERING: SUCCESS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "feature_registry",
+        "script": "features/feature_store.py",
+        "return_code": 0,
+        "stdout": "FEATURE STORE STATUS: SUCCESS\nRegistered features: 11\nMapped features: 11\nOffline feature columns: 32\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "feature_quality",
+        "script": "features/feature_quality_checks.py",
+        "return_code": 0,
+        "stdout": "\nFEATURE QUALITY, LEAKAGE AND FAIRNESS CHECKS\nPASS: required_fields\nPASS: no_known_future_outcome_columns\nPASS: all_features_mapped\nPASS: mapped_columns_exist\nPASS: valid_as_of_dates\nPASS: no_direct_pii_columns\nPASS: job_description_point_in_time_valid\nPASS: capacity_not_used_as_competency\nPASS: pending_expectations_not_authoritative\n\nOVERALL STATUS: SUCCESS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "learning_plans",
+        "script": "planning/plan_generator.py",
+        "return_code": 0,
+        "stdout": "LEARNING PLANS GENERATED: 9\nModules assigned: 23\nUnmapped skill instances: 9\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "evaluation_queue",
+        "script": "planning/evaluation_workflow.py",
+        "return_code": 0,
+        "stdout": "EVALUATION TEMPLATES CREATED: 23\nAll evaluations require a human reviewer; no scores or approvals were fabricated.\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "dynamic_scheduling",
+        "script": "scheduling/schedule_generator.py",
+        "return_code": 0,
+        "stdout": "NO SCHEDULING INPUT CHANGES DETECTED.\nREUSING SCHEDULE VERSION: SCHED-20261213T120803176771Z\nSNAPSHOT DIRECTORY: data\\operational_store\\schedule_versions\\SCHED-20261213T120803176771Z\nSCHEDULE ROWS: 46\nSCHEDULE STATUS: UNCHANGED - NO NEW VERSION CREATED\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "online_feature_serving",
+        "script": "features/feature_serving.py",
+        "return_code": 0,
+        "stdout": "ONLINE FEATURE ROWS: 9\nOFFLINE/ONLINE ROW COUNT PARITY: PASS\nOFFLINE/ONLINE KEY PARITY: PASS\nOFFLINE/ONLINE FEATURE HASH PARITY: PASS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "document_index",
+        "script": "ingestion/document_ingestion.py",
+        "return_code": 0,
+        "stdout": "DOCUMENTS INDEXED: 21\nSTORE: C:\\development\\AAS_assignment_1\\data\\vector_store\\document_store.sqlite\nRepresentation: deterministic hashed term vectors; no external embedding service required.\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "monitoring",
+        "script": "monitoring/quality_monitor.py",
+        "return_code": 0,
+        "stdout": "FEATURE QUALITY MONITORING\nPASS: feature_rows_present\nPASS: no_null_employee_ids\nPASS: capacity_nonnegative\nPASS: journey_values_valid\nDRIFT MONITOR STATUS: WITHIN_THRESHOLD\nDRIFT ALERT FEATURES: []\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "governance_versioning",
+        "script": "governance/versioning.py",
+        "return_code": 0,
+        "stdout": "VERSIONED ARTIFACTS: 57\n",
+        "stderr": "",
+        "status": "success"
+      }
+    ],
+    "status": "success",
+    "finished_at": "2026-12-13T12:16:09.496567+00:00"
+  },
+  {
+    "run_id": "RUN-20261213T121648Z",
+    "started_at": "2026-12-13T12:16:48.243247+00:00",
+    "stages": [
+      {
+        "stage": "feature_engineering",
+        "script": "features/feature_engineering.py",
+        "return_code": 0,
+        "stdout": "\nFEATURE ENGINEERING\n------------------------------------------------------------\n\nFEATURE ENGINEERING SUMMARY\n------------------------------------------------------------\nEmployee journey records: 9\nFeature columns: 32\n\nRECORDS BY JOURNEY\njourney_type\nonboarding    3\npromotion     3\nwork_stack    3\n\nFEATURE STORE VERIFICATION\nemployee_id journey_type  resume_role_fit_pct  appraisal_average_rating  weekly_available_hours\n     EMP001   onboarding                 60.0                       NaN                     8.0\n     EMP002   onboarding                100.0                       NaN                     7.0\n     EMP003   onboarding                 60.0                       NaN                     8.0\n     EMP004    promotion                  NaN                      3.83                     5.0\n     EMP005    promotion                  NaN                      3.88                     6.0\n     EMP006    promotion                  NaN                      3.85                     5.0\n     EMP007   work_stack                  NaN                       NaN                     4.0\n     EMP008   work_stack                  NaN                       NaN                     5.0\n     EMP009   work_stack                  NaN                       NaN                     3.0\n\nFEATURE TABLE CREATED: offline_employee_features\n\nFEATURE ENGINEERING: SUCCESS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "feature_registry",
+        "script": "features/feature_store.py",
+        "return_code": 0,
+        "stdout": "FEATURE STORE STATUS: SUCCESS\nRegistered features: 11\nMapped features: 11\nOffline feature columns: 32\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "feature_quality",
+        "script": "features/feature_quality_checks.py",
+        "return_code": 0,
+        "stdout": "\nFEATURE QUALITY, LEAKAGE AND FAIRNESS CHECKS\nPASS: required_fields\nPASS: no_known_future_outcome_columns\nPASS: all_features_mapped\nPASS: mapped_columns_exist\nPASS: valid_as_of_dates\nPASS: no_direct_pii_columns\nPASS: job_description_point_in_time_valid\nPASS: capacity_not_used_as_competency\nPASS: pending_expectations_not_authoritative\n\nOVERALL STATUS: SUCCESS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "learning_plans",
+        "script": "planning/plan_generator.py",
+        "return_code": 0,
+        "stdout": "LEARNING PLANS GENERATED: 9\nModules assigned: 23\nUnmapped skill instances: 9\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "evaluation_queue",
+        "script": "planning/evaluation_workflow.py",
+        "return_code": 0,
+        "stdout": "EVALUATION TEMPLATES CREATED: 23\nAll evaluations require a human reviewer; no scores or approvals were fabricated.\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "dynamic_scheduling",
+        "script": "scheduling/schedule_generator.py",
+        "return_code": 0,
+        "stdout": "NO SCHEDULING INPUT CHANGES DETECTED.\nREUSING SCHEDULE VERSION: SCHED-20261213T120803176771Z\nSNAPSHOT DIRECTORY: data\\operational_store\\schedule_versions\\SCHED-20261213T120803176771Z\nSCHEDULE ROWS: 46\nSCHEDULE STATUS: UNCHANGED - NO NEW VERSION CREATED\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "online_feature_serving",
+        "script": "features/feature_serving.py",
+        "return_code": 0,
+        "stdout": "ONLINE FEATURE ROWS: 9\nOFFLINE/ONLINE ROW COUNT PARITY: PASS\nOFFLINE/ONLINE KEY PARITY: PASS\nOFFLINE/ONLINE FEATURE HASH PARITY: PASS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "document_index",
+        "script": "ingestion/document_ingestion.py",
+        "return_code": 0,
+        "stdout": "DOCUMENTS INDEXED: 21\nSTORE: C:\\development\\AAS_assignment_1\\data\\vector_store\\document_store.sqlite\nRepresentation: deterministic hashed term vectors; no external embedding service required.\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "monitoring",
+        "script": "monitoring/quality_monitor.py",
+        "return_code": 0,
+        "stdout": "FEATURE QUALITY MONITORING\nPASS: feature_rows_present\nPASS: no_null_employee_ids\nPASS: capacity_nonnegative\nPASS: journey_values_valid\nDRIFT MONITOR STATUS: WITHIN_THRESHOLD\nDRIFT ALERT FEATURES: []\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "governance_versioning",
+        "script": "governance/versioning.py",
+        "return_code": 0,
+        "stdout": "VERSIONED ARTIFACTS: 57\n",
+        "stderr": "",
+        "status": "success"
+      }
+    ],
+    "status": "success",
+    "finished_at": "2026-12-13T12:17:02.113163+00:00"
+  },
+  {
+    "run_id": "RUN-20261213T124313Z",
+    "started_at": "2026-12-13T12:43:13.928020+00:00",
+    "stages": [
+      {
+        "stage": "feature_engineering",
+        "script": "features/feature_engineering.py",
+        "return_code": 0,
+        "stdout": "\nFEATURE ENGINEERING\n------------------------------------------------------------\n\nFEATURE ENGINEERING SUMMARY\n------------------------------------------------------------\nEmployee journey records: 9\nFeature columns: 32\n\nRECORDS BY JOURNEY\njourney_type\nonboarding    3\npromotion     3\nwork_stack    3\n\nFEATURE STORE VERIFICATION\nemployee_id journey_type  resume_role_fit_pct  appraisal_average_rating  weekly_available_hours\n     EMP001   onboarding                 60.0                       NaN                     8.0\n     EMP002   onboarding                100.0                       NaN                     7.0\n     EMP003   onboarding                 60.0                       NaN                     8.0\n     EMP004    promotion                  NaN                      3.83                     5.0\n     EMP005    promotion                  NaN                      3.88                     6.0\n     EMP006    promotion                  NaN                      3.85                     5.0\n     EMP007   work_stack                  NaN                       NaN                     4.0\n     EMP008   work_stack                  NaN                       NaN                     5.0\n     EMP009   work_stack                  NaN                       NaN                     3.0\n\nFEATURE TABLE CREATED: offline_employee_features\n\nFEATURE ENGINEERING: SUCCESS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "feature_registry",
+        "script": "features/feature_store.py",
+        "return_code": 0,
+        "stdout": "FEATURE STORE STATUS: SUCCESS\nRegistered features: 11\nMapped features: 11\nOffline feature columns: 32\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "feature_quality",
+        "script": "features/feature_quality_checks.py",
+        "return_code": 0,
+        "stdout": "\nFEATURE QUALITY, LEAKAGE AND FAIRNESS CHECKS\nPASS: required_fields\nPASS: no_known_future_outcome_columns\nPASS: all_features_mapped\nPASS: mapped_columns_exist\nPASS: valid_as_of_dates\nPASS: no_direct_pii_columns\nPASS: job_description_point_in_time_valid\nPASS: capacity_not_used_as_competency\nPASS: pending_expectations_not_authoritative\n\nOVERALL STATUS: SUCCESS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "learning_plans",
+        "script": "planning/plan_generator.py",
+        "return_code": 0,
+        "stdout": "LEARNING PLANS GENERATED: 9\nModules assigned: 23\nUnmapped skill instances: 9\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "evaluation_queue",
+        "script": "planning/evaluation_workflow.py",
+        "return_code": 0,
+        "stdout": "EVALUATION TEMPLATES CREATED: 23\nAll evaluations require a human reviewer; no scores or approvals were fabricated.\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "dynamic_scheduling",
+        "script": "scheduling/schedule_generator.py",
+        "return_code": 0,
+        "stdout": "NO SCHEDULING INPUT CHANGES DETECTED.\nREUSING SCHEDULE VERSION: SCHED-20261213T120803176771Z\nSNAPSHOT DIRECTORY: data\\operational_store\\schedule_versions\\SCHED-20261213T120803176771Z\nSCHEDULE ROWS: 46\nSCHEDULE STATUS: UNCHANGED - NO NEW VERSION CREATED\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "online_feature_serving",
+        "script": "features/feature_serving.py",
+        "return_code": 0,
+        "stdout": "ONLINE FEATURE ROWS: 9\nOFFLINE/ONLINE ROW COUNT PARITY: PASS\nOFFLINE/ONLINE KEY PARITY: PASS\nOFFLINE/ONLINE FEATURE HASH PARITY: PASS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "document_index",
+        "script": "ingestion/document_ingestion.py",
+        "return_code": 0,
+        "stdout": "DOCUMENTS INDEXED: 21\nSTORE: C:\\development\\AAS_assignment_1\\data\\vector_store\\document_store.sqlite\nRepresentation: deterministic hashed term vectors; no external embedding service required.\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "monitoring",
+        "script": "monitoring/quality_monitor.py",
+        "return_code": 0,
+        "stdout": "FEATURE QUALITY MONITORING\nPASS: feature_rows_present\nPASS: no_null_employee_ids\nPASS: capacity_nonnegative\nPASS: journey_values_valid\nDRIFT MONITOR STATUS: WITHIN_THRESHOLD\nDRIFT ALERT FEATURES: []\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "governance_versioning",
+        "script": "governance/versioning.py",
+        "return_code": 0,
+        "stdout": "VERSIONED ARTIFACTS: 57\n",
+        "stderr": "",
+        "status": "success"
+      }
+    ],
+    "status": "success",
+    "finished_at": "2026-12-13T12:43:25.982198+00:00"
+  },
+  {
+    "run_id": "RUN-20261213T140643Z",
+    "started_at": "2026-12-13T14:06:43.477823+00:00",
+    "stages": [
+      {
+        "stage": "feature_engineering",
+        "script": "features/feature_engineering.py",
+        "return_code": 0,
+        "stdout": "\nFEATURE ENGINEERING\n------------------------------------------------------------\n\nFEATURE ENGINEERING SUMMARY\n------------------------------------------------------------\nEmployee journey records: 9\nFeature columns: 32\n\nRECORDS BY JOURNEY\njourney_type\nonboarding    3\npromotion     3\nwork_stack    3\n\nFEATURE STORE VERIFICATION\nemployee_id journey_type  resume_role_fit_pct  appraisal_average_rating  weekly_available_hours\n     EMP001   onboarding                 60.0                       NaN                     8.0\n     EMP002   onboarding                100.0                       NaN                     7.0\n     EMP003   onboarding                 60.0                       NaN                     8.0\n     EMP004    promotion                  NaN                      3.83                     5.0\n     EMP005    promotion                  NaN                      3.88                     6.0\n     EMP006    promotion                  NaN                      3.85                     5.0\n     EMP007   work_stack                  NaN                       NaN                     4.0\n     EMP008   work_stack                  NaN                       NaN                     5.0\n     EMP009   work_stack                  NaN                       NaN                     3.0\n\nFEATURE TABLE CREATED: offline_employee_features\n\nFEATURE ENGINEERING: SUCCESS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "feature_registry",
+        "script": "features/feature_store.py",
+        "return_code": 0,
+        "stdout": "FEATURE STORE STATUS: SUCCESS\nRegistered features: 11\nMapped features: 11\nOffline feature columns: 32\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "feature_quality",
+        "script": "features/feature_quality_checks.py",
+        "return_code": 0,
+        "stdout": "\nFEATURE QUALITY, LEAKAGE AND FAIRNESS CHECKS\nPASS: required_fields\nPASS: no_known_future_outcome_columns\nPASS: all_features_mapped\nPASS: mapped_columns_exist\nPASS: valid_as_of_dates\nPASS: no_direct_pii_columns\nPASS: job_description_point_in_time_valid\nPASS: capacity_not_used_as_competency\nPASS: pending_expectations_not_authoritative\n\nOVERALL STATUS: SUCCESS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "learning_plans",
+        "script": "planning/plan_generator.py",
+        "return_code": 0,
+        "stdout": "LEARNING PLANS GENERATED: 9\nModules assigned: 23\nUnmapped skill instances: 9\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "evaluation_queue",
+        "script": "planning/evaluation_workflow.py",
+        "return_code": 0,
+        "stdout": "EVALUATION TEMPLATES CREATED: 23\nAll evaluations require a human reviewer; no scores or approvals were fabricated.\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "dynamic_scheduling",
+        "script": "scheduling/schedule_generator.py",
+        "return_code": 0,
+        "stdout": "NO SCHEDULING INPUT CHANGES DETECTED.\nREUSING SCHEDULE VERSION: SCHED-20261213T120803176771Z\nSNAPSHOT DIRECTORY: data\\operational_store\\schedule_versions\\SCHED-20261213T120803176771Z\nSCHEDULE ROWS: 46\nSCHEDULE STATUS: UNCHANGED - NO NEW VERSION CREATED\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "online_feature_serving",
+        "script": "features/feature_serving.py",
+        "return_code": 0,
+        "stdout": "ONLINE FEATURE ROWS: 9\nOFFLINE/ONLINE ROW COUNT PARITY: PASS\nOFFLINE/ONLINE KEY PARITY: PASS\nOFFLINE/ONLINE FEATURE HASH PARITY: PASS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "document_index",
+        "script": "ingestion/document_ingestion.py",
+        "return_code": 0,
+        "stdout": "DOCUMENTS INDEXED: 21\nSTORE: C:\\development\\AAS_assignment_1\\data\\vector_store\\document_store.sqlite\nRepresentation: deterministic hashed term vectors; no external embedding service required.\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "monitoring",
+        "script": "monitoring/quality_monitor.py",
+        "return_code": 0,
+        "stdout": "FEATURE QUALITY MONITORING\nPASS: feature_rows_present\nPASS: no_null_employee_ids\nPASS: capacity_nonnegative\nPASS: journey_values_valid\nDRIFT MONITOR STATUS: WITHIN_THRESHOLD\nDRIFT ALERT FEATURES: []\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "governance_versioning",
+        "script": "governance/versioning.py",
+        "return_code": 0,
+        "stdout": "GOVERNANCE VERSIONING\n---------------------\nCurrent artifacts: 57\nAdded: 0\nModified: 1\nRemoved: 0\nHistorical manifests: 2\nChange status: CHANGES_DETECTED\n",
+        "stderr": "",
+        "status": "success"
+      }
+    ],
+    "status": "success",
+    "finished_at": "2026-12-13T14:06:59.636646+00:00"
+  },
+  {
+    "run_id": "RUN-20261213T141514Z",
+    "started_at": "2026-12-13T14:15:14.025745+00:00",
+    "stages": [
+      {
+        "stage": "feature_engineering",
+        "script": "features/feature_engineering.py",
+        "return_code": 0,
+        "stdout": "\nFEATURE ENGINEERING\n------------------------------------------------------------\n\nFEATURE ENGINEERING SUMMARY\n------------------------------------------------------------\nEmployee journey records: 9\nFeature columns: 32\n\nRECORDS BY JOURNEY\njourney_type\nonboarding    3\npromotion     3\nwork_stack    3\n\nFEATURE STORE VERIFICATION\nemployee_id journey_type  resume_role_fit_pct  appraisal_average_rating  weekly_available_hours\n     EMP001   onboarding                 60.0                       NaN                     8.0\n     EMP002   onboarding                100.0                       NaN                     7.0\n     EMP003   onboarding                 60.0                       NaN                     8.0\n     EMP004    promotion                  NaN                      3.83                     5.0\n     EMP005    promotion                  NaN                      3.88                     6.0\n     EMP006    promotion                  NaN                      3.85                     5.0\n     EMP007   work_stack                  NaN                       NaN                     4.0\n     EMP008   work_stack                  NaN                       NaN                     5.0\n     EMP009   work_stack                  NaN                       NaN                     3.0\n\nFEATURE TABLE CREATED: offline_employee_features\n\nFEATURE ENGINEERING: SUCCESS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "feature_registry",
+        "script": "features/feature_store.py",
+        "return_code": 0,
+        "stdout": "FEATURE STORE STATUS: SUCCESS\nRegistered features: 11\nMapped features: 11\nOffline feature columns: 32\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "feature_quality",
+        "script": "features/feature_quality_checks.py",
+        "return_code": 0,
+        "stdout": "\nFEATURE QUALITY, LEAKAGE AND FAIRNESS CHECKS\nPASS: required_fields\nPASS: no_known_future_outcome_columns\nPASS: all_features_mapped\nPASS: mapped_columns_exist\nPASS: valid_as_of_dates\nPASS: no_direct_pii_columns\nPASS: job_description_point_in_time_valid\nPASS: capacity_not_used_as_competency\nPASS: pending_expectations_not_authoritative\n\nOVERALL STATUS: SUCCESS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "learning_plans",
+        "script": "planning/plan_generator.py",
+        "return_code": 0,
+        "stdout": "LEARNING PLANS GENERATED: 9\nModules assigned: 23\nUnmapped skill instances: 9\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "evaluation_queue",
+        "script": "planning/evaluation_workflow.py",
+        "return_code": 0,
+        "stdout": "EVALUATION TEMPLATES CREATED: 23\nAll evaluations require a human reviewer; no scores or approvals were fabricated.\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "dynamic_scheduling",
+        "script": "scheduling/schedule_generator.py",
+        "return_code": 0,
+        "stdout": "NO SCHEDULING INPUT CHANGES DETECTED.\nREUSING SCHEDULE VERSION: SCHED-20261213T120803176771Z\nSNAPSHOT DIRECTORY: data\\operational_store\\schedule_versions\\SCHED-20261213T120803176771Z\nSCHEDULE ROWS: 46\nSCHEDULE STATUS: UNCHANGED - NO NEW VERSION CREATED\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "online_feature_serving",
+        "script": "features/feature_serving.py",
+        "return_code": 0,
+        "stdout": "ONLINE FEATURE ROWS: 9\nOFFLINE/ONLINE ROW COUNT PARITY: PASS\nOFFLINE/ONLINE KEY PARITY: PASS\nOFFLINE/ONLINE FEATURE HASH PARITY: PASS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "document_index",
+        "script": "ingestion/document_ingestion.py",
+        "return_code": 0,
+        "stdout": "DOCUMENTS INDEXED: 21\nSTORE: C:\\development\\AAS_assignment_1\\data\\vector_store\\document_store.sqlite\nRepresentation: deterministic hashed term vectors; no external embedding service required.\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "monitoring",
+        "script": "monitoring/quality_monitor.py",
+        "return_code": 0,
+        "stdout": "FEATURE QUALITY MONITORING\nPASS: feature_rows_present\nPASS: no_null_employee_ids\nPASS: capacity_nonnegative\nPASS: journey_values_valid\nDRIFT MONITOR STATUS: WITHIN_THRESHOLD\nDRIFT ALERT FEATURES: []\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "governance_versioning",
+        "script": "governance/versioning.py",
+        "return_code": 0,
+        "stdout": "GOVERNANCE VERSIONING\n---------------------\nCurrent artifacts: 57\nAdded: 0\nModified: 0\nRemoved: 0\nHistorical manifests: 3\nChange status: NO_CHANGES\n",
+        "stderr": "",
+        "status": "success"
+      }
+    ],
+    "status": "success",
+    "finished_at": "2026-12-13T14:15:30.417577+00:00"
+  },
+  {
+    "run_id": "RUN-20261213T153158Z",
+    "started_at": "2026-12-13T15:31:58.293961+00:00",
+    "stages": [
+      {
+        "stage": "feature_engineering",
+        "script": "features/feature_engineering.py",
+        "return_code": 0,
+        "stdout": "\nFEATURE ENGINEERING\n------------------------------------------------------------\n\nFEATURE ENGINEERING SUMMARY\n------------------------------------------------------------\nEmployee journey records: 9\nFeature columns: 32\n\nRECORDS BY JOURNEY\njourney_type\nonboarding    3\npromotion     3\nwork_stack    3\n\nFEATURE STORE VERIFICATION\nemployee_id journey_type  resume_role_fit_pct  appraisal_average_rating  weekly_available_hours\n     EMP001   onboarding                 60.0                       NaN                     8.0\n     EMP002   onboarding                100.0                       NaN                     7.0\n     EMP003   onboarding                 60.0                       NaN                     8.0\n     EMP004    promotion                  NaN                      3.83                     5.0\n     EMP005    promotion                  NaN                      3.88                     6.0\n     EMP006    promotion                  NaN                      3.85                     5.0\n     EMP007   work_stack                  NaN                       NaN                     4.0\n     EMP008   work_stack                  NaN                       NaN                     5.0\n     EMP009   work_stack                  NaN                       NaN                     3.0\n\nFEATURE TABLE CREATED: offline_employee_features\n\nFEATURE ENGINEERING: SUCCESS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "feature_registry",
+        "script": "features/feature_store.py",
+        "return_code": 0,
+        "stdout": "FEATURE STORE STATUS: SUCCESS\nRegistered features: 11\nMapped features: 11\nOffline feature columns: 32\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "feature_quality",
+        "script": "features/feature_quality_checks.py",
+        "return_code": 0,
+        "stdout": "\nFEATURE QUALITY, LEAKAGE AND FAIRNESS CHECKS\nPASS: required_fields\nPASS: no_known_future_outcome_columns\nPASS: all_features_mapped\nPASS: mapped_columns_exist\nPASS: valid_as_of_dates\nPASS: no_direct_pii_columns\nPASS: job_description_point_in_time_valid\nPASS: capacity_not_used_as_competency\nPASS: pending_expectations_not_authoritative\n\nOVERALL STATUS: SUCCESS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "learning_plans",
+        "script": "planning/plan_generator.py",
+        "return_code": 0,
+        "stdout": "LEARNING PLANS GENERATED: 9\nModules assigned: 23\nUnmapped skill instances: 9\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "evaluation_queue",
+        "script": "planning/evaluation_workflow.py",
+        "return_code": 0,
+        "stdout": "EVALUATION TEMPLATES CREATED: 23\nAll evaluations require a human reviewer; no scores or approvals were fabricated.\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "dynamic_scheduling",
+        "script": "scheduling/schedule_generator.py",
+        "return_code": 0,
+        "stdout": "NO SCHEDULING INPUT CHANGES DETECTED.\nREUSING SCHEDULE VERSION: SCHED-20261213T120803176771Z\nSNAPSHOT DIRECTORY: data\\operational_store\\schedule_versions\\SCHED-20261213T120803176771Z\nSCHEDULE ROWS: 46\nSCHEDULE STATUS: UNCHANGED - NO NEW VERSION CREATED\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "online_feature_serving",
+        "script": "features/feature_serving.py",
+        "return_code": 0,
+        "stdout": "ONLINE FEATURE ROWS: 9\nOFFLINE/ONLINE ROW COUNT PARITY: PASS\nOFFLINE/ONLINE KEY PARITY: PASS\nOFFLINE/ONLINE FEATURE HASH PARITY: PASS\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "document_index",
+        "script": "ingestion/document_ingestion.py",
+        "return_code": 0,
+        "stdout": "DOCUMENTS INDEXED: 21\nSTORE: C:\\development\\AAS_assignment_1\\data\\vector_store\\document_store.sqlite\nRepresentation: deterministic hashed term vectors; no external embedding service required.\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "monitoring",
+        "script": "monitoring/quality_monitor.py",
+        "return_code": 0,
+        "stdout": "FEATURE QUALITY MONITORING\nPASS: feature_rows_present\nPASS: no_null_employee_ids\nPASS: capacity_nonnegative\nPASS: journey_values_valid\nDRIFT MONITOR STATUS: WITHIN_THRESHOLD\nDRIFT ALERT FEATURES: []\n",
+        "stderr": "",
+        "status": "success"
+      },
+      {
+        "stage": "governance_versioning",
+        "script": "governance/versioning.py",
+        "return_code": 0,
+        "stdout": "GOVERNANCE VERSIONING\n---------------------\nCurrent artifacts: 57\nAdded: 0\nModified: 0\nRemoved: 0\nHistorical manifests: 3\nChange status: NO_CHANGES\n",
+        "stderr": "",
+        "status": "success"
+      }
+    ],
+    "status": "success",
+    "finished_at": "2026-12-13T15:32:15.801509+00:00"
+  }
+]

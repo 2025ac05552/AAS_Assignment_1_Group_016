@@ -1,0 +1,36 @@
+﻿
+[
+  {
+    "event_id": "WE001",
+    "employee_id": "EMP007",
+    "case_id": "JC007",
+    "event_type": "project_milestone",
+    "event_description": "Kubernetes platform integration testing",
+    "start_date": "2027-01-05",
+    "end_date": "2027-01-09",
+    "impact_level": "high",
+    "learning_capacity_change_hours": -2
+  },
+  {
+    "event_id": "WE002",
+    "employee_id": "EMP008",
+    "case_id": "JC008",
+    "event_type": "project_milestone",
+    "event_description": "MLOps prototype demonstration",
+    "start_date": "2027-01-25",
+    "end_date": "2027-01-29",
+    "impact_level": "high",
+    "learning_capacity_change_hours": -3
+  },
+  {
+    "event_id": "WE003",
+    "employee_id": "EMP009",
+    "case_id": "JC009",
+    "event_type": "release_window",
+    "event_description": "Cloud-native CI/CD production release",
+    "start_date": "2027-01-18",
+    "end_date": "2027-01-22",
+    "impact_level": "critical",
+    "learning_capacity_change_hours": -3
+  }
+]
